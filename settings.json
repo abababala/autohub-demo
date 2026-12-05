@@ -356,7 +356,7 @@
       "title": "Wedding hire",
       "text": "Luxury Mercedes Benz for wedding hire.",
       "price_note": "From a price you set",
-      "image": "",
+      "image": "/assets/uploads/IMG_5713.jpeg",
       "link": "#rentals",
       "button": "See cars"
     },
@@ -364,7 +364,7 @@
       "title": "Airport pickup",
       "text": "Executive airport pickups in a prado",
       "price_note": "",
-      "image": "",
+      "image": "/assets/uploads/IMG_5716.jpeg",
       "link": "#contact",
       "button": "Ask us"
     },
@@ -372,7 +372,7 @@
       "title": "Corporate hire",
       "text": "Prados for corporate hire.",
       "price_note": "",
-      "image": "",
+      "image": "/assets/uploads/IMG_5717.jpeg",
       "link": "#contact",
       "button": "Get a quote"
     }

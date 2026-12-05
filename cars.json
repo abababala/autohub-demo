@@ -135,11 +135,11 @@
       "title": "Placeholder Pickup 2021",
       "brand": "Brand A",
       "model": "Model",
-      "year": 2021,
-      "body": "Pickup",
-      "price": 18000000,
-      "old_price": null,
-      "negotiable": false,
+      "year": 2020,
+      "body": "SUV",
+      "price": 28000000,
+      "old_price": 30000000,
+      "negotiable": true,
       "status": "available",
       "sold_date": "",
       "condition": "Foreign used",
@@ -153,11 +153,32 @@
       "location": "Showroom",
       "photos": [
         {
-          "image": ""
+          "image": "/assets/uploads/IMG_5618.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5617.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5619.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5621.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5620.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5623.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5624.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5626.jpeg"
         }
       ],
       "video": "",
-      "description": "Placeholder description of the car.",
+      "description": "Comfy car for the family or big groups.",
       "featured": false,
       "papers": "Customs paid, Registered",
       "inspection": [

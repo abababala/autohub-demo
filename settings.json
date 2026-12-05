@@ -93,20 +93,20 @@
   },
   "brands": [
     {
-      "name": "Brand A",
-      "logo": ""
+      "name": "Audi",
+      "logo": "/assets/uploads/IMG_5669.jpeg"
     },
     {
-      "name": "Brand B",
-      "logo": ""
+      "name": "Kia",
+      "logo": "/assets/uploads/IMG_5668.jpeg"
     },
     {
-      "name": "Brand C",
-      "logo": ""
+      "name": "Chevrolet",
+      "logo": "/assets/uploads/IMG_5667.jpeg"
     },
     {
-      "name": "Brand D",
-      "logo": ""
+      "name": "Dodge",
+      "logo": "/assets/uploads/IMG_5670.jpeg"
     }
   ],
   "sections": [

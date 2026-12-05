@@ -109,7 +109,7 @@
       "tint": false,
       "bg": "",
       "color": "",
-      "image": ""
+      "image": "/assets/uploads/IMG_5638.jpeg"
     },
     {
       "id": "inventory",
@@ -122,7 +122,7 @@
       "tint": false,
       "bg": "",
       "color": "",
-      "image": ""
+      "image": "/assets/uploads/IMG_5616.jpeg"
     },
     {
       "id": "sold",
@@ -135,7 +135,7 @@
       "tint": true,
       "bg": "",
       "color": "",
-      "image": ""
+      "image": "/assets/uploads/IMG_5604.jpeg"
     },
     {
       "id": "rentals",
@@ -252,7 +252,7 @@
       "tint": false,
       "bg": "",
       "color": "",
-      "image": ""
+      "image": "/assets/uploads/IMG_5646.jpeg"
     },
     {
       "id": "contact",
@@ -265,7 +265,7 @@
       "tint": true,
       "bg": "",
       "color": "",
-      "image": ""
+      "image": "/assets/uploads/IMG_5657.jpeg"
     }
   ],
   "sales": {
@@ -380,37 +380,37 @@
   "why": [
     {
       "title": "Inspected cars",
-      "text": "Placeholder text."
+      "text": "Cars are inspected by professionals."
     },
     {
       "title": "Clear papers",
-      "text": "Placeholder text."
+      "text": "All paperwork are fully ready."
     },
     {
       "title": "Fair prices",
-      "text": "Placeholder text."
+      "text": "Get the best price and value for your cars."
     },
     {
       "title": "After-sales care",
-      "text": "Placeholder text."
+      "text": "We have the best after sale care for you."
     }
   ],
   "how_buy": [
     {
       "title": "Choose a car",
-      "text": "Placeholder text."
+      "text": "Pick from our list of cars on our website or come to our dealership."
     },
     {
       "title": "Inspect or test drive",
-      "text": "Placeholder text."
+      "text": "Come for a test drive."
     },
     {
       "title": "Pay or reserve",
-      "text": "Placeholder text."
+      "text": "Pay in full or reserve your preferred card."
     },
     {
       "title": "Drive away",
-      "text": "Placeholder text."
+      "text": "Drive into the sunset of happiness."
     }
   ],
   "how_rent": [

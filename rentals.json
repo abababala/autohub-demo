@@ -1,10 +1,10 @@
 {
   "items": [
     {
-      "id": "placeholder-rental-1",
-      "title": "Placeholder Sedan Hire",
+      "id": "family-hyundai-sonata",
+      "title": "Hyundai Sonata for rent 2011",
       "brand": "Brand A",
-      "year": 2021,
+      "year": 2011,
       "body": "Sedan",
       "seats": 5,
       "transmission": "Automatic",
@@ -18,16 +18,29 @@
       "status": "available",
       "suited_for": "Airport, Business",
       "features": "Air conditioning, Bluetooth, USB charging",
-      "description": "Placeholder description.",
-      "photos": [],
+      "description": "Clean car for your airport pickups or everyday rental",
+      "photos": [
+        {
+          "image": "/assets/uploads/IMG_5687.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5688.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5689.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5690.jpeg"
+        }
+      ],
       "booked_dates": "",
       "hidden": false
     },
     {
-      "id": "placeholder-rental-2",
-      "title": "Placeholder SUV Hire",
-      "brand": "Brand A",
-      "year": 2021,
+      "id": "caoa-hery-tiggo",
+      "title": "SUV for Hire • CAOA Chery Tiggo 9 2.0T",
+      "brand": "Caoa",
+      "year": 2025,
       "body": "SUV",
       "seats": 7,
       "transmission": "Automatic",
@@ -41,8 +54,24 @@
       "status": "available",
       "suited_for": "Weddings, Family",
       "features": "Air conditioning, Bluetooth, USB charging",
-      "description": "Placeholder description.",
-      "photos": [],
+      "description": "Comfy and durable suv for your needs.",
+      "photos": [
+        {
+          "image": "/assets/uploads/IMG_5681.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5679.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5680.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5683.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5682.jpeg"
+        }
+      ],
       "booked_dates": "2026-12-20 to 2026-12-24",
       "hidden": false
     },

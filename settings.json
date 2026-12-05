@@ -2,10 +2,10 @@
   "brand": {
     "name": "",
     "title": "",
-    "logo": "",
-    "logo_only": false,
-    "logo_height": null,
-    "favicon": "",
+    "logo": "/assets/uploads/Copy of Copy of Halal - 1.png",
+    "logo_only": true,
+    "logo_height": 16,
+    "favicon": "/assets/uploads/Copy of Copy of Halal - 1.png",
     "hours": ""
   },
   "contact": {
@@ -13,7 +13,7 @@
     "whatsapp_sales": "08067384022",
     "whatsapp_rentals": "08067384022",
     "email": "hello@example.com",
-    "address": "Placeholder address, city",
+    "address": "No. 12, Aaliyah street, kuje, Abuja.",
     "country_code": "234"
   },
   "currency": {

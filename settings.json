@@ -93,7 +93,7 @@
       "tint": false,
       "bg": "",
       "color": "",
-      "image": "/assets/uploads/IMG_5638.jpeg"
+      "image": ""
     },
     {
       "id": "inventory",
@@ -106,7 +106,7 @@
       "tint": false,
       "bg": "",
       "color": "",
-      "image": "/assets/uploads/IMG_5616.jpeg"
+      "image": ""
     },
     {
       "id": "sold",
@@ -119,7 +119,7 @@
       "tint": true,
       "bg": "",
       "color": "",
-      "image": "/assets/uploads/IMG_5604.jpeg"
+      "image": ""
     },
     {
       "id": "rentals",
@@ -132,7 +132,7 @@
       "tint": false,
       "bg": "",
       "color": "",
-      "image": "/assets/uploads/IMG_5713.jpeg"
+      "image": ""
     },
     {
       "id": "packages",
@@ -145,7 +145,7 @@
       "tint": true,
       "bg": "",
       "color": "",
-      "image": "/assets/uploads/IMG_5717.jpeg"
+      "image": ""
     },
     {
       "id": "why",
@@ -158,7 +158,7 @@
       "tint": false,
       "bg": "",
       "color": "",
-      "image": "/assets/uploads/IMG_5714.jpeg"
+      "image": ""
     },
     {
       "id": "how",
@@ -171,7 +171,7 @@
       "tint": true,
       "bg": "",
       "color": "",
-      "image": "/assets/uploads/IMG_5716.jpeg"
+      "image": ""
     },
     {
       "id": "sell",
@@ -184,7 +184,7 @@
       "tint": false,
       "bg": "",
       "color": "",
-      "image": "/assets/uploads/IMG_5694.jpeg"
+      "image": ""
     },
     {
       "id": "finance",
@@ -197,7 +197,7 @@
       "tint": true,
       "bg": "",
       "color": "",
-      "image": "/assets/uploads/IMG_5693.jpeg"
+      "image": ""
     },
     {
       "id": "reviews",
@@ -210,7 +210,7 @@
       "tint": false,
       "bg": "",
       "color": "",
-      "image": "/assets/uploads/IMG_5692.jpeg"
+      "image": ""
     },
     {
       "id": "faq",
@@ -223,7 +223,7 @@
       "tint": true,
       "bg": "",
       "color": "",
-      "image": "/assets/uploads/IMG_5691.jpeg"
+      "image": ""
     },
     {
       "id": "terms",
@@ -236,7 +236,7 @@
       "tint": false,
       "bg": "",
       "color": "",
-      "image": "/assets/uploads/IMG_5646.jpeg"
+      "image": ""
     },
     {
       "id": "contact",
@@ -249,7 +249,7 @@
       "tint": true,
       "bg": "",
       "color": "",
-      "image": "/assets/uploads/IMG_5657.jpeg"
+      "image": ""
     }
   ],
   "sales": {
@@ -340,7 +340,7 @@
       "title": "Wedding hire",
       "text": "Luxury Mercedes Benz for wedding hire.",
       "price_note": "From a price you set",
-      "image": "/assets/uploads/IMG_5713.jpeg",
+      "image": "/assets/uploads/IMG_5714.jpeg",
       "link": "#rentals",
       "button": "See cars"
     },
@@ -348,7 +348,7 @@
       "title": "Airport pickup",
       "text": "Executive airport pickups in a prado",
       "price_note": "",
-      "image": "/assets/uploads/IMG_5716.jpeg",
+      "image": "/assets/uploads/IMG_5717.jpeg",
       "link": "#contact",
       "button": "Ask us"
     },

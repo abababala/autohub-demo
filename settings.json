@@ -1,12 +1,12 @@
 {
   "brand": {
-    "name": "AutoHub",
-    "title": "AutoHub: cars for sale and hire",
+    "name": "",
+    "title": "",
     "logo": "",
     "logo_only": false,
-    "logo_height": 36,
+    "logo_height": null,
     "favicon": "",
-    "hours": "Mon to Sat, 8am to 6pm"
+    "hours": ""
   },
   "contact": {
     "phone": "08067384022",

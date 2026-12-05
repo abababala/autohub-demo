@@ -50,39 +50,7 @@
     "cta_label": "Enquire",
     "cta_link": "#contact"
   },
-  "hero": {
-    "style": "carousel",
-    "align": "left",
-    "height": 92,
-    "overlay": 0.25,
-    "interval": 6,
-    "slides": [
-      {
-        "image": "",
-        "kicker": "Placeholder slide one",
-        "title": "Find the car that fits your life",
-        "text": "A short line about what you sell and hire.",
-        "button_label": "Browse cars",
-        "button_link": "#inventory"
-      },
-      {
-        "image": "",
-        "kicker": "Placeholder slide two",
-        "title": "Hire by the day, week or month",
-        "text": "A short line about your rental service.",
-        "button_label": "See rentals",
-        "button_link": "#rentals"
-      },
-      {
-        "image": "",
-        "kicker": "Placeholder slide three",
-        "title": "Trade in your car with us",
-        "text": "A short line about trade-ins.",
-        "button_label": "Get a quote",
-        "button_link": "#sell"
-      }
-    ]
-  },
+  "hero": null,
   "finder": {
     "enabled": true,
     "buy_label": "Buy",

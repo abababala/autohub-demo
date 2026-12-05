@@ -277,13 +277,13 @@
       "hidden": false
     },
     {
-      "id": "placeholder-car-5",
+      "id": "2016-Dodge-Charger",
       "stock_code": "AH105",
-      "title": "Placeholder Van 2019",
+      "title": "Dodge Charger 2016",
       "brand": "Brand A",
-      "model": "Model",
-      "year": 2019,
-      "body": "Van",
+      "model": "Dodge",
+      "year": 2016,
+      "body": "Sedan",
       "price": 11000000,
       "old_price": null,
       "negotiable": false,
@@ -295,10 +295,29 @@
       "fuel": "Petrol",
       "engine": "2.0L",
       "drivetrain": "FWD",
-      "color": "Silver",
+      "color": "Black and Red",
       "seats": 5,
       "location": "Showroom",
-      "photos": [],
+      "photos": [
+        {
+          "image": "/assets/uploads/IMG_5650.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5651.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5653.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5656.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5652.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5655.jpeg"
+        }
+      ],
       "video": "",
       "description": "Placeholder description of the car.",
       "featured": false,
@@ -324,13 +343,13 @@
       "hidden": false
     },
     {
-      "id": "placeholder-car-6",
+      "id": "2018-Porsche-Macan-Sport",
       "stock_code": "AH106",
-      "title": "Placeholder Sedan 2017",
+      "title": "Porsche Macan Sport 2018",
       "brand": "Brand A",
       "model": "Model",
-      "year": 2020,
-      "body": "Sedan",
+      "year": 2018,
+      "body": "SUV",
       "price": 5200000,
       "old_price": null,
       "negotiable": true,
@@ -342,10 +361,29 @@
       "fuel": "Petrol",
       "engine": "2.0L",
       "drivetrain": "FWD",
-      "color": "Silver",
+      "color": "Black",
       "seats": 5,
       "location": "Showroom",
-      "photos": [],
+      "photos": [
+        {
+          "image": "/assets/uploads/IMG_5657.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5658.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5660.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5664.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5659.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5663.jpeg"
+        }
+      ],
       "video": "",
       "description": "Placeholder description of the car.",
       "featured": false,

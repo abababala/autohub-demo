@@ -1,9 +1,9 @@
 {
   "items": [
     {
-      "id": "placeholder-car-1",
+      "id": "2019-Honda-Accord-LX",
       "stock_code": "AH101",
-      "title": "Placeholder SUV 2019",
+      "title": "2019 Honda Accord LX Sedan",
       "brand": "Brand A",
       "model": "Model",
       "year": 2019,
@@ -19,7 +19,7 @@
       "fuel": "Petrol",
       "engine": "2.0L",
       "drivetrain": "FWD",
-      "color": "Silver",
+      "color": "Silver Blue",
       "seats": 5,
       "location": "Showroom",
       "photos": [
@@ -70,11 +70,11 @@
       "hidden": true
     },
     {
-      "id": "placeholder-car-2",
+      "id": "2021-Kia-LXS•Sedan•4D",
       "stock_code": "AH102",
-      "title": "Placeholder Sedan 2020",
+      "title": "Kia K5•LXS 2021",
       "brand": "Brand A",
-      "model": "Model",
+      "model": "Kia",
       "year": 2021,
       "body": "Sedan",
       "price": 9200000,
@@ -88,7 +88,7 @@
       "fuel": "Petrol",
       "engine": "2.0L",
       "drivetrain": "FWD",
-      "color": "Silver",
+      "color": "Black",
       "seats": 5,
       "location": "Showroom",
       "photos": [
@@ -130,9 +130,9 @@
       "hidden": false
     },
     {
-      "id": "placeholder-car-3",
+      "id": "2020-Audi-Q3",
       "stock_code": "AH103",
-      "title": "Placeholder Pickup 2021",
+      "title": "2020 Audi Q3",
       "brand": "Brand A",
       "model": "Model",
       "year": 2020,
@@ -148,7 +148,7 @@
       "fuel": "Petrol",
       "engine": "2.0L",
       "drivetrain": "FWD",
-      "color": "Silver",
+      "color": "Red",
       "seats": 5,
       "location": "Showroom",
       "photos": [
@@ -179,7 +179,7 @@
       ],
       "video": "",
       "description": "Comfy car for the family or big groups.",
-      "featured": false,
+      "featured": true,
       "papers": "Customs paid, Registered",
       "inspection": [
         {
@@ -202,13 +202,13 @@
       "hidden": false
     },
     {
-      "id": "placeholder-car-4",
+      "id": "2020-Chevrolet-Silverado-1500",
       "stock_code": "AH104",
-      "title": "Placeholder Hatchback 2018",
+      "title": "Chevrolet Silverado 2020 1500",
       "brand": "Brand A",
-      "model": "Model",
-      "year": 2018,
-      "body": "Hatchback",
+      "model": "1500",
+      "year": 2020,
+      "body": "Pickup",
       "price": 4300000,
       "old_price": null,
       "negotiable": true,
@@ -220,12 +220,40 @@
       "fuel": "Petrol",
       "engine": "2.0L",
       "drivetrain": "FWD",
-      "color": "Silver",
+      "color": "Burnt Orange",
       "seats": 5,
       "location": "Showroom",
-      "photos": [],
+      "photos": [
+        {
+          "image": "/assets/uploads/IMG_5638.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5640.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5639.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5637.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5642.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5644.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5649.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5646.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5648.jpeg"
+        }
+      ],
       "video": "",
-      "description": "Placeholder description of the car.",
+      "description": "For your upmost convinces.",
       "featured": false,
       "papers": "Customs paid, Registered",
       "inspection": [

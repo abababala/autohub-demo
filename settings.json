@@ -445,16 +445,16 @@
   },
   "reviews": [
     {
-      "name": "Placeholder name",
+      "name": "Ali Sani",
       "car": "Car bought",
-      "text": "A short customer comment goes here.",
-      "photo": ""
+      "text": "It’s beyond my expectations, I love my car.",
+      "photo": "/assets/uploads/IMG_5658.jpeg"
     },
     {
-      "name": "Another name",
+      "name": "Steve Richard",
       "car": "Car rented",
-      "text": "Another short comment.",
-      "photo": ""
+      "text": "The best rental service",
+      "photo": "/assets/uploads/IMG_5681.jpeg"
     }
   ],
   "faq": [
@@ -755,7 +755,7 @@
       }
     ],
     "links": [],
-    "legal": "Placeholder legal text."
+    "legal": "Certified car dealership"
   },
   "share": {
     "enabled": true,

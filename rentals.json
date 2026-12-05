@@ -76,10 +76,10 @@
       "hidden": false
     },
     {
-      "id": "placeholder-rental-3",
-      "title": "Placeholder Bus Hire",
-      "brand": "Brand A",
-      "year": 2021,
+      "id": "luxury-rental-bus",
+      "title": "Luxury 18 seater bus • Benz",
+      "brand": "MERCEDES-BENZ",
+      "year": 2025,
       "body": "Bus",
       "seats": 18,
       "transmission": "Automatic",
@@ -94,30 +94,65 @@
       "suited_for": "Events, Groups",
       "features": "Air conditioning, Bluetooth, USB charging",
       "description": "Placeholder description.",
-      "photos": [],
+      "photos": [
+        {
+          "image": "/assets/uploads/IMG_5695.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5696.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5702.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5698.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5700.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5701.jpeg"
+        }
+      ],
       "booked_dates": "",
       "hidden": false
     },
     {
-      "id": "placeholder-rental-4",
-      "title": "Placeholder Luxury Hire",
-      "brand": "Brand A",
+      "id": "mercedes-benz-gle53",
+      "title": "MERCEDES-BENZ GLE53 AMG 4MATIC",
+      "brand": "MERCEDES-BENZ",
       "year": 2021,
-      "body": "Sedan",
-      "seats": 4,
+      "body": "Coupe",
+      "seats": 5,
       "transmission": "Automatic",
       "fuel": "Petrol",
       "daily": 200000,
       "weekly": 1200000,
       "monthly": null,
       "driver_daily": null,
-      "deposit": 100000,
+      "deposit": 1000000,
       "mileage_limit": "200 km per day",
       "status": "rented_out",
       "suited_for": "Weddings, VIP",
       "features": "Air conditioning, Bluetooth, USB charging",
-      "description": "Placeholder description.",
-      "photos": [],
+      "description": "Exotic Mercedes Benz for you.",
+      "photos": [
+        {
+          "image": "/assets/uploads/IMG_5703.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5704.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5707.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5706.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5708.jpeg"
+        }
+      ],
       "booked_dates": "",
       "hidden": false
     }

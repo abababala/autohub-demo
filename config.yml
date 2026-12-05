@@ -21,12 +21,12 @@ collections:
       collapsed: true
       fields:
       - name: name
-        label: Name
-        widget: Business name
+        label: Business name
+        widget: string
         required: false
       - name: title
-        label: Title
-        widget: Browser tab title
+        label: Browser tab title
+        widget: string
         required: false
       - name: logo
         label: Logo
@@ -50,8 +50,8 @@ collections:
         widget: image
         required: false
       - name: hours
-        label: Hours
-        widget: Opening hours
+        label: Opening hours
+        widget: string
         required: false
     - name: contact
       label: Phone, WhatsApp and address
@@ -61,19 +61,19 @@ collections:
       fields:
       - name: phone
         label: Phone
-        widget: Phone
+        widget: string
         required: false
       - name: whatsapp_sales
-        label: Whatsapp sales
-        widget: WhatsApp for sales
+        label: WhatsApp for sales
+        widget: string
         required: false
       - name: whatsapp_rentals
-        label: Whatsapp rentals
-        widget: WhatsApp for rentals
+        label: WhatsApp for rentals
+        widget: string
         required: false
       - name: email
         label: Email
-        widget: Email
+        widget: string
         required: false
       - name: address
         label: Address
@@ -81,7 +81,7 @@ collections:
         required: false
       - name: country_code
         label: Country code
-        widget: Country code
+        widget: string
         required: false
         hint: 234 for Nigeria. Numbers starting with 0 are converted for WhatsApp.
     - name: currency
@@ -91,8 +91,8 @@ collections:
       collapsed: true
       fields:
       - name: symbol
-        label: Symbol
-        widget: Currency symbol
+        label: Currency symbol
+        widget: string
         required: false
         hint: For example ₦
     - name: theme
@@ -214,19 +214,19 @@ collections:
         default: true
       - name: text
         label: Text
-        widget: Text
+        widget: string
         required: false
       - name: link
         label: Link
-        widget: Link
+        widget: string
         required: false
       - name: link_label
         label: Link label
-        widget: Link label
+        widget: string
         required: false
       - name: end
-        label: End
-        widget: Ends at
+        label: Ends at
+        widget: string
         required: false
         hint: 'Format: 2026-12-31T23:59:00+01:00. It hides itself after this time.'
     - name: header
@@ -236,12 +236,12 @@ collections:
       collapsed: true
       fields:
       - name: cta_label
-        label: Cta label
-        widget: Button label
+        label: Button label
+        widget: string
         required: false
       - name: cta_link
-        label: Cta link
-        widget: Link
+        label: Link
+        widget: string
         required: false
         hint: '#contact, #rentals or a web address'
     - name: hero
@@ -298,12 +298,12 @@ collections:
           widget: image
           required: false
         - name: kicker
-          label: Kicker
-          widget: Small line
+          label: Small line
+          widget: string
           required: false
         - name: title
-          label: Title
-          widget: Headline
+          label: Headline
+          widget: string
           required: false
         - name: text
           label: Text
@@ -311,11 +311,11 @@ collections:
           required: false
         - name: button_label
           label: Button label
-          widget: Button label
+          widget: string
           required: false
         - name: button_link
           label: Button link
-          widget: Button link
+          widget: string
           required: false
         summary: '{{title}}'
     - name: finder
@@ -330,20 +330,20 @@ collections:
         required: false
         default: true
       - name: buy_label
-        label: Buy label
-        widget: Buy tab label
+        label: Buy tab label
+        widget: string
         required: false
       - name: rent_label
-        label: Rent label
-        widget: Rent tab label
+        label: Rent tab label
+        widget: string
         required: false
       - name: buy_button
-        label: Buy button
-        widget: Buy button label
+        label: Buy button label
+        widget: string
         required: false
       - name: rent_button
-        label: Rent button
-        widget: Rent button label
+        label: Rent button label
+        widget: string
         required: false
       - name: budgets
         label: Budget bands, one per line
@@ -356,8 +356,8 @@ collections:
       required: false
       fields:
       - name: name
-        label: Name
-        widget: Brand
+        label: Brand
+        widget: string
         required: false
       - name: logo
         label: Logo (optional)
@@ -394,15 +394,15 @@ collections:
         default: true
       - name: title
         label: Title
-        widget: Title
+        widget: string
         required: false
       - name: intro
         label: Intro under title
         widget: text
         required: false
       - name: nav
-        label: Nav
-        widget: Menu label
+        label: Menu label
+        widget: string
         required: false
       - name: space
         label: Spacing
@@ -455,19 +455,19 @@ collections:
         fields:
         - name: available
           label: Available
-          widget: Available
+          widget: string
           required: false
         - name: reserved
           label: Reserved
-          widget: Reserved
+          widget: string
           required: false
         - name: sold
           label: Sold
-          widget: Sold
+          widget: string
           required: false
         - name: rented_out
           label: Rented out
-          widget: Rented out
+          widget: string
           required: false
       - name: show_sold_in_grid
         label: Keep sold cars in the main list
@@ -484,8 +484,8 @@ collections:
         required: false
         fields:
         - name: label
-          label: Label
-          widget: Button text
+          label: Button text
+          widget: string
           required: false
         - name: message
           label: Message sent
@@ -544,19 +544,19 @@ collections:
           default: true
         - name: bank
           label: Bank
-          widget: Bank
+          widget: string
           required: false
         - name: name
-          label: Name
-          widget: Account name
+          label: Account name
+          widget: string
           required: false
         - name: number
-          label: Number
-          widget: Account number
+          label: Account number
+          widget: string
           required: false
         - name: hold_days
-          label: Hold days
-          widget: Days the car is held
+          label: Days the car is held
+          widget: string
           required: false
         - name: note
           label: Note
@@ -598,8 +598,8 @@ collections:
         required: false
         fields:
         - name: label
-          label: Label
-          widget: Name
+          label: Name
+          widget: string
           required: false
         - name: price
           label: Price
@@ -629,7 +629,7 @@ collections:
         fields:
         - name: area
           label: Area
-          widget: Area
+          widget: string
           required: false
         - name: fee
           label: Fee
@@ -646,8 +646,8 @@ collections:
         required: false
         fields:
         - name: q
-          label: Q
-          widget: Heading
+          label: Heading
+          widget: string
           required: false
         - name: a
           label: Text
@@ -661,7 +661,7 @@ collections:
       fields:
       - name: title
         label: Title
-        widget: Title
+        widget: string
         required: false
       - name: text
         label: Text
@@ -669,7 +669,7 @@ collections:
         required: false
       - name: price_note
         label: Price note
-        widget: Price note
+        widget: string
         required: false
       - name: image
         label: Photo
@@ -677,11 +677,11 @@ collections:
         required: false
       - name: link
         label: Link
-        widget: Link
+        widget: string
         required: false
       - name: button
-        label: Button
-        widget: Button label
+        label: Button label
+        widget: string
         required: false
       summary: '{{title}}'
     - name: why
@@ -691,7 +691,7 @@ collections:
       fields:
       - name: title
         label: Title
-        widget: Title
+        widget: string
         required: false
       - name: text
         label: Text
@@ -704,8 +704,8 @@ collections:
       required: false
       fields:
       - name: title
-        label: Title
-        widget: Step
+        label: Step
+        widget: string
         required: false
       - name: text
         label: Text
@@ -718,8 +718,8 @@ collections:
       required: false
       fields:
       - name: title
-        label: Title
-        widget: Step
+        label: Step
+        widget: string
         required: false
       - name: text
         label: Text
@@ -733,7 +733,7 @@ collections:
       fields:
       - name: name
         label: Name
-        widget: Name
+        widget: string
         required: false
       - name: logo
         label: Logo
@@ -752,7 +752,7 @@ collections:
       fields:
       - name: title
         label: Title
-        widget: Title
+        widget: string
         required: false
       - name: text
         label: Text
@@ -765,11 +765,11 @@ collections:
       fields:
       - name: name
         label: Name
-        widget: Name
+        widget: string
         required: false
       - name: car
-        label: Car
-        widget: Car or service
+        label: Car or service
+        widget: string
         required: false
       - name: text
         label: Review
@@ -786,8 +786,8 @@ collections:
       required: false
       fields:
       - name: q
-        label: Q
-        widget: Question
+        label: Question
+        widget: string
         required: false
       - name: a
         label: Answer
@@ -801,7 +801,7 @@ collections:
       fields:
       - name: name
         label: Name
-        widget: Name
+        widget: string
         required: false
       - name: address
         label: Address
@@ -809,24 +809,24 @@ collections:
         required: false
       - name: hours
         label: Hours
-        widget: Hours
+        widget: string
         required: false
       - name: phone
         label: Phone
-        widget: Phone
+        widget: string
         required: false
       - name: whatsapp
-        label: Whatsapp
-        widget: WhatsApp
+        label: WhatsApp
+        widget: string
         required: false
       - name: lat
-        label: Lat
-        widget: Latitude
+        label: Latitude
+        widget: string
         required: false
         hint: In Google Maps press and hold the spot, copy the first number.
       - name: lng
-        label: Lng
-        widget: Longitude
+        label: Longitude
+        widget: string
         required: false
       summary: '{{name}}'
     - name: forms
@@ -851,16 +851,16 @@ collections:
           widget: text
           required: false
         - name: button
-          label: Button
-          widget: Button label
+          label: Button label
+          widget: string
           required: false
         - name: success
-          label: Success
-          widget: Thank you message
+          label: Thank you message
+          widget: string
           required: false
         - name: endpoint
-          label: Endpoint
-          widget: Form endpoint URL
+          label: Form endpoint URL
+          widget: string
           required: false
           hint: Formspree URL or Google Apps Script URL. Leave empty until connected.
         - name: format
@@ -878,11 +878,11 @@ collections:
           fields:
           - name: label
             label: Label
-            widget: Label
+            widget: string
             required: false
           - name: name
-            label: Name
-            widget: Field key
+            label: Field key
+            widget: string
             required: false
             hint: Short, no spaces
           - name: type
@@ -904,8 +904,8 @@ collections:
             required: false
             default: false
           - name: options
-            label: Options
-            widget: Dropdown options
+            label: Dropdown options
+            widget: string
             required: false
             hint: Comma separated, dropdown only
           summary: '{{label}}'
@@ -925,16 +925,16 @@ collections:
           widget: text
           required: false
         - name: button
-          label: Button
-          widget: Button label
+          label: Button label
+          widget: string
           required: false
         - name: success
-          label: Success
-          widget: Thank you message
+          label: Thank you message
+          widget: string
           required: false
         - name: endpoint
-          label: Endpoint
-          widget: Form endpoint URL
+          label: Form endpoint URL
+          widget: string
           required: false
           hint: Formspree URL or Google Apps Script URL. Leave empty until connected.
         - name: format
@@ -952,11 +952,11 @@ collections:
           fields:
           - name: label
             label: Label
-            widget: Label
+            widget: string
             required: false
           - name: name
-            label: Name
-            widget: Field key
+            label: Field key
+            widget: string
             required: false
             hint: Short, no spaces
           - name: type
@@ -978,8 +978,8 @@ collections:
             required: false
             default: false
           - name: options
-            label: Options
-            widget: Dropdown options
+            label: Dropdown options
+            widget: string
             required: false
             hint: Comma separated, dropdown only
           summary: '{{label}}'
@@ -999,16 +999,16 @@ collections:
           widget: text
           required: false
         - name: button
-          label: Button
-          widget: Button label
+          label: Button label
+          widget: string
           required: false
         - name: success
-          label: Success
-          widget: Thank you message
+          label: Thank you message
+          widget: string
           required: false
         - name: endpoint
-          label: Endpoint
-          widget: Form endpoint URL
+          label: Form endpoint URL
+          widget: string
           required: false
           hint: Formspree URL or Google Apps Script URL. Leave empty until connected.
         - name: format
@@ -1026,11 +1026,11 @@ collections:
           fields:
           - name: label
             label: Label
-            widget: Label
+            widget: string
             required: false
           - name: name
-            label: Name
-            widget: Field key
+            label: Field key
+            widget: string
             required: false
             hint: Short, no spaces
           - name: type
@@ -1052,8 +1052,8 @@ collections:
             required: false
             default: false
           - name: options
-            label: Options
-            widget: Dropdown options
+            label: Dropdown options
+            widget: string
             required: false
             hint: Comma separated, dropdown only
           summary: '{{label}}'
@@ -1073,16 +1073,16 @@ collections:
           widget: text
           required: false
         - name: button
-          label: Button
-          widget: Button label
+          label: Button label
+          widget: string
           required: false
         - name: success
-          label: Success
-          widget: Thank you message
+          label: Thank you message
+          widget: string
           required: false
         - name: endpoint
-          label: Endpoint
-          widget: Form endpoint URL
+          label: Form endpoint URL
+          widget: string
           required: false
           hint: Formspree URL or Google Apps Script URL. Leave empty until connected.
         - name: format
@@ -1100,11 +1100,11 @@ collections:
           fields:
           - name: label
             label: Label
-            widget: Label
+            widget: string
             required: false
           - name: name
-            label: Name
-            widget: Field key
+            label: Field key
+            widget: string
             required: false
             hint: Short, no spaces
           - name: type
@@ -1126,8 +1126,8 @@ collections:
             required: false
             default: false
           - name: options
-            label: Options
-            widget: Dropdown options
+            label: Dropdown options
+            widget: string
             required: false
             hint: Comma separated, dropdown only
           summary: '{{label}}'
@@ -1147,16 +1147,16 @@ collections:
           widget: text
           required: false
         - name: button
-          label: Button
-          widget: Button label
+          label: Button label
+          widget: string
           required: false
         - name: success
-          label: Success
-          widget: Thank you message
+          label: Thank you message
+          widget: string
           required: false
         - name: endpoint
-          label: Endpoint
-          widget: Form endpoint URL
+          label: Form endpoint URL
+          widget: string
           required: false
           hint: Formspree URL or Google Apps Script URL. Leave empty until connected.
         - name: format
@@ -1174,11 +1174,11 @@ collections:
           fields:
           - name: label
             label: Label
-            widget: Label
+            widget: string
             required: false
           - name: name
-            label: Name
-            widget: Field key
+            label: Field key
+            widget: string
             required: false
             hint: Short, no spaces
           - name: type
@@ -1200,8 +1200,8 @@ collections:
             required: false
             default: false
           - name: options
-            label: Options
-            widget: Dropdown options
+            label: Dropdown options
+            widget: string
             required: false
             hint: Comma separated, dropdown only
           summary: '{{label}}'
@@ -1221,16 +1221,16 @@ collections:
           widget: text
           required: false
         - name: button
-          label: Button
-          widget: Button label
+          label: Button label
+          widget: string
           required: false
         - name: success
-          label: Success
-          widget: Thank you message
+          label: Thank you message
+          widget: string
           required: false
         - name: endpoint
-          label: Endpoint
-          widget: Form endpoint URL
+          label: Form endpoint URL
+          widget: string
           required: false
           hint: Formspree URL or Google Apps Script URL. Leave empty until connected.
         - name: format
@@ -1248,11 +1248,11 @@ collections:
           fields:
           - name: label
             label: Label
-            widget: Label
+            widget: string
             required: false
           - name: name
-            label: Name
-            widget: Field key
+            label: Field key
+            widget: string
             required: false
             hint: Short, no spaces
           - name: type
@@ -1274,8 +1274,8 @@ collections:
             required: false
             default: false
           - name: options
-            label: Options
-            widget: Dropdown options
+            label: Dropdown options
+            widget: string
             required: false
             hint: Comma separated, dropdown only
           summary: '{{label}}'
@@ -1312,11 +1312,11 @@ collections:
         default: true
       - name: sales_label
         label: Sales label
-        widget: Sales label
+        widget: string
         required: false
       - name: rentals_label
         label: Rentals label
-        widget: Rentals label
+        widget: string
         required: false
       - name: sales_message
         label: Sales message
@@ -1342,12 +1342,12 @@ collections:
         required: false
         fields:
         - name: label
-          label: Label
-          widget: Name
+          label: Name
+          widget: string
           required: false
         - name: url
-          label: Url
-          widget: Link
+          label: Link
+          widget: string
           required: false
         summary: '{{label}}'
       - name: links
@@ -1357,11 +1357,11 @@ collections:
         fields:
         - name: label
           label: Label
-          widget: Label
+          widget: string
           required: false
         - name: url
-          label: Url
-          widget: Link
+          label: Link
+          widget: string
           required: false
         summary: '{{label}}'
       - name: legal
@@ -1380,8 +1380,8 @@ collections:
         required: false
         default: true
       - name: text
-        label: Text
-        widget: Message
+        label: Message
+        widget: string
         required: false
   - name: cars
     label: Cars for sale
@@ -1394,25 +1394,25 @@ collections:
       required: false
       fields:
       - name: id
-        label: Id
-        widget: Link name
+        label: Link name
+        widget: string
         required: false
         hint: Short, lowercase, letters and dashes only, e.g. camry-2018-01. Never change it after publishing.
       - name: stock_code
         label: Stock code
-        widget: Stock code
+        widget: string
         required: false
       - name: title
         label: Title
-        widget: Title
+        widget: string
         required: false
       - name: brand
         label: Brand
-        widget: Brand
+        widget: string
         required: false
       - name: model
         label: Model
-        widget: Model
+        widget: string
         required: false
       - name: year
         label: Year
@@ -1465,12 +1465,12 @@ collections:
         - sold
       - name: sold_date
         label: Sold date
-        widget: Sold date
+        widget: string
         required: false
         hint: YYYY-MM-DD
       - name: condition
-        label: Condition
-        widget: Condition label
+        label: Condition label
+        widget: string
         required: false
         hint: e.g. Brand new, Foreign used, Locally used
       - name: mileage
@@ -1482,24 +1482,24 @@ collections:
         max: 100000000
         step: 1
       - name: transmission
-        label: Transmission
-        widget: Gearbox
+        label: Gearbox
+        widget: string
         required: false
       - name: fuel
         label: Fuel
-        widget: Fuel
+        widget: string
         required: false
       - name: engine
         label: Engine
-        widget: Engine
+        widget: string
         required: false
       - name: drivetrain
-        label: Drivetrain
-        widget: Drive
+        label: Drive
+        widget: string
         required: false
       - name: color
         label: Color
-        widget: Color
+        widget: string
         required: false
       - name: seats
         label: Seats
@@ -1511,7 +1511,7 @@ collections:
         step: 1
       - name: location
         label: Location
-        widget: Location
+        widget: string
         required: false
       - name: photos
         label: Photos
@@ -1524,8 +1524,8 @@ collections:
           required: false
         summary: Photo
       - name: video
-        label: Video
-        widget: Video link
+        label: Video link
+        widget: string
         required: false
       - name: description
         label: Description
@@ -1537,8 +1537,8 @@ collections:
         required: false
         default: false
       - name: papers
-        label: Papers
-        widget: Papers, comma separated
+        label: Papers, comma separated
+        widget: string
         required: false
         hint: e.g. Customs paid, Registered, Complete documents
       - name: inspection
@@ -1548,7 +1548,7 @@ collections:
         fields:
         - name: item
           label: Item
-          widget: Item
+          widget: string
           required: false
         - name: ok
           label: OK
@@ -1557,12 +1557,12 @@ collections:
           default: true
         - name: note
           label: Note
-          widget: Note
+          widget: string
           required: false
         summary: '{{item}}'
       - name: inspection_pdf
-        label: file
-        widget: Inspection PDF
+        label: Inspection PDF
+        widget: file
         required: false
       - name: hidden
         label: Hide (draft)
@@ -1581,17 +1581,17 @@ collections:
       required: false
       fields:
       - name: id
-        label: Id
-        widget: Link name
+        label: Link name
+        widget: string
         required: false
         hint: Short, lowercase, letters and dashes only. Never change it after publishing.
       - name: title
         label: Title
-        widget: Title
+        widget: string
         required: false
       - name: brand
         label: Brand
-        widget: Brand
+        widget: string
         required: false
       - name: year
         label: Year
@@ -1615,12 +1615,12 @@ collections:
         max: 60
         step: 1
       - name: transmission
-        label: Transmission
-        widget: Gearbox
+        label: Gearbox
+        widget: string
         required: false
       - name: fuel
         label: Fuel
-        widget: Fuel
+        widget: string
         required: false
       - name: daily
         label: Per day
@@ -1664,7 +1664,7 @@ collections:
         step: 1
       - name: mileage_limit
         label: Mileage limit
-        widget: Mileage limit
+        widget: string
         required: false
       - name: status
         label: Status
@@ -1674,13 +1674,13 @@ collections:
         - available
         - rented_out
       - name: suited_for
-        label: Suited for
-        widget: Suited for, comma separated
+        label: Suited for, comma separated
+        widget: string
         required: false
         hint: Weddings, Airport, Business
       - name: features
-        label: Features
-        widget: Features, comma separated
+        label: Features, comma separated
+        widget: string
         required: false
       - name: description
         label: Description

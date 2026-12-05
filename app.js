@@ -2,7 +2,7 @@
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const para=s=>String(s??'').split(/\n+/).filter(Boolean).map(p=>`<p>${esc(p)}</p>`).join('');
-const url=u=>/^\s*javascript:/i.test(u||'')?'#':esc(u||'#');
+const url=u=>{u=String(u||'#');if(/^\s*javascript:/i.test(u))return '#';if(/^\/(?!\/)/.test(u)&&u.length>1)u=u.slice(1);return esc(u)};
 const load=async f=>{try{return await(await fetch(f+'.json',{cache:'no-store'})).json()}catch(e){return null}};
 const [S,CJ,RJ]=await Promise.all(['settings','cars','rentals'].map(load));
 const app=$('#app');

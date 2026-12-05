@@ -1,0 +1,286 @@
+{
+  "items": [
+    {
+      "id": "placeholder-car-1",
+      "stock_code": "AH101",
+      "title": "Placeholder SUV 2019",
+      "brand": "Brand A",
+      "model": "Model",
+      "year": 2019,
+      "body": "SUV",
+      "price": 14500000,
+      "old_price": null,
+      "negotiable": false,
+      "status": "available",
+      "sold_date": "",
+      "condition": "Locally used",
+      "mileage": 47000,
+      "transmission": "Automatic",
+      "fuel": "Petrol",
+      "engine": "2.0L",
+      "drivetrain": "FWD",
+      "color": "Silver",
+      "seats": 5,
+      "location": "Showroom",
+      "photos": [],
+      "video": "",
+      "description": "Placeholder description of the car.",
+      "featured": true,
+      "papers": "Customs paid, Registered",
+      "inspection": [
+        {
+          "item": "Engine",
+          "ok": true,
+          "note": ""
+        },
+        {
+          "item": "Body",
+          "ok": true,
+          "note": ""
+        },
+        {
+          "item": "Interior",
+          "ok": true,
+          "note": ""
+        }
+      ],
+      "inspection_pdf": "",
+      "hidden": false
+    },
+    {
+      "id": "placeholder-car-2",
+      "stock_code": "AH102",
+      "title": "Placeholder Sedan 2020",
+      "brand": "Brand A",
+      "model": "Model",
+      "year": 2020,
+      "body": "Sedan",
+      "price": 9200000,
+      "old_price": 9800000,
+      "negotiable": true,
+      "status": "available",
+      "sold_date": "",
+      "condition": "Brand new",
+      "mileage": 54000,
+      "transmission": "Automatic",
+      "fuel": "Petrol",
+      "engine": "2.0L",
+      "drivetrain": "FWD",
+      "color": "Silver",
+      "seats": 5,
+      "location": "Showroom",
+      "photos": [],
+      "video": "",
+      "description": "Placeholder description of the car.",
+      "featured": true,
+      "papers": "Customs paid, Registered",
+      "inspection": [
+        {
+          "item": "Engine",
+          "ok": true,
+          "note": ""
+        },
+        {
+          "item": "Body",
+          "ok": true,
+          "note": ""
+        },
+        {
+          "item": "Interior",
+          "ok": true,
+          "note": ""
+        }
+      ],
+      "inspection_pdf": "",
+      "hidden": false
+    },
+    {
+      "id": "placeholder-car-3",
+      "stock_code": "AH103",
+      "title": "Placeholder Pickup 2021",
+      "brand": "Brand A",
+      "model": "Model",
+      "year": 2021,
+      "body": "Pickup",
+      "price": 18000000,
+      "old_price": null,
+      "negotiable": false,
+      "status": "available",
+      "sold_date": "",
+      "condition": "Foreign used",
+      "mileage": 61000,
+      "transmission": "Automatic",
+      "fuel": "Petrol",
+      "engine": "2.0L",
+      "drivetrain": "FWD",
+      "color": "Silver",
+      "seats": 5,
+      "location": "Showroom",
+      "photos": [],
+      "video": "",
+      "description": "Placeholder description of the car.",
+      "featured": false,
+      "papers": "Customs paid, Registered",
+      "inspection": [
+        {
+          "item": "Engine",
+          "ok": true,
+          "note": ""
+        },
+        {
+          "item": "Body",
+          "ok": true,
+          "note": ""
+        },
+        {
+          "item": "Interior",
+          "ok": true,
+          "note": ""
+        }
+      ],
+      "inspection_pdf": "",
+      "hidden": false
+    },
+    {
+      "id": "placeholder-car-4",
+      "stock_code": "AH104",
+      "title": "Placeholder Hatchback 2018",
+      "brand": "Brand A",
+      "model": "Model",
+      "year": 2018,
+      "body": "Hatchback",
+      "price": 4300000,
+      "old_price": null,
+      "negotiable": true,
+      "status": "available",
+      "sold_date": "",
+      "condition": "Locally used",
+      "mileage": 68000,
+      "transmission": "Automatic",
+      "fuel": "Petrol",
+      "engine": "2.0L",
+      "drivetrain": "FWD",
+      "color": "Silver",
+      "seats": 5,
+      "location": "Showroom",
+      "photos": [],
+      "video": "",
+      "description": "Placeholder description of the car.",
+      "featured": false,
+      "papers": "Customs paid, Registered",
+      "inspection": [
+        {
+          "item": "Engine",
+          "ok": true,
+          "note": ""
+        },
+        {
+          "item": "Body",
+          "ok": true,
+          "note": ""
+        },
+        {
+          "item": "Interior",
+          "ok": true,
+          "note": ""
+        }
+      ],
+      "inspection_pdf": "",
+      "hidden": false
+    },
+    {
+      "id": "placeholder-car-5",
+      "stock_code": "AH105",
+      "title": "Placeholder Van 2019",
+      "brand": "Brand A",
+      "model": "Model",
+      "year": 2019,
+      "body": "Van",
+      "price": 11000000,
+      "old_price": null,
+      "negotiable": false,
+      "status": "reserved",
+      "sold_date": "",
+      "condition": "Brand new",
+      "mileage": 75000,
+      "transmission": "Automatic",
+      "fuel": "Petrol",
+      "engine": "2.0L",
+      "drivetrain": "FWD",
+      "color": "Silver",
+      "seats": 5,
+      "location": "Showroom",
+      "photos": [],
+      "video": "",
+      "description": "Placeholder description of the car.",
+      "featured": false,
+      "papers": "Customs paid, Registered",
+      "inspection": [
+        {
+          "item": "Engine",
+          "ok": true,
+          "note": ""
+        },
+        {
+          "item": "Body",
+          "ok": true,
+          "note": ""
+        },
+        {
+          "item": "Interior",
+          "ok": true,
+          "note": ""
+        }
+      ],
+      "inspection_pdf": "",
+      "hidden": false
+    },
+    {
+      "id": "placeholder-car-6",
+      "stock_code": "AH106",
+      "title": "Placeholder Sedan 2017",
+      "brand": "Brand A",
+      "model": "Model",
+      "year": 2020,
+      "body": "Sedan",
+      "price": 5200000,
+      "old_price": null,
+      "negotiable": true,
+      "status": "sold",
+      "sold_date": "2026-11-20",
+      "condition": "Foreign used",
+      "mileage": 82000,
+      "transmission": "Automatic",
+      "fuel": "Petrol",
+      "engine": "2.0L",
+      "drivetrain": "FWD",
+      "color": "Silver",
+      "seats": 5,
+      "location": "Showroom",
+      "photos": [],
+      "video": "",
+      "description": "Placeholder description of the car.",
+      "featured": false,
+      "papers": "Customs paid, Registered",
+      "inspection": [
+        {
+          "item": "Engine",
+          "ok": true,
+          "note": ""
+        },
+        {
+          "item": "Body",
+          "ok": true,
+          "note": ""
+        },
+        {
+          "item": "Interior",
+          "ok": true,
+          "note": ""
+        }
+      ],
+      "inspection_pdf": "",
+      "hidden": false
+    }
+  ]
+}

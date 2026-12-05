@@ -1,0 +1,1709 @@
+backend:
+  name: github
+  repo: abababala/autohub-demo
+  branch: main
+media_folder: assets/uploads
+public_folder: assets/uploads
+locale: en
+collections:
+- name: site
+  label: Site
+  files:
+  - name: settings
+    label: Settings and content
+    file: settings.json
+    format: json
+    fields:
+    - name: brand
+      label: Logo and business name
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: name
+        label: Name
+        widget: Business name
+        required: false
+      - name: title
+        label: Title
+        widget: Browser tab title
+        required: false
+      - name: logo
+        label: Logo
+        widget: image
+        required: false
+      - name: logo_only
+        label: Show only the logo, hide the name
+        widget: boolean
+        required: false
+        default: false
+      - name: logo_height
+        label: Logo height (px)
+        widget: number
+        required: false
+        value_type: float
+        min: 16
+        max: 120
+        step: 1
+      - name: favicon
+        label: Favicon
+        widget: image
+        required: false
+      - name: hours
+        label: Hours
+        widget: Opening hours
+        required: false
+    - name: contact
+      label: Phone, WhatsApp and address
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: phone
+        label: Phone
+        widget: Phone
+        required: false
+      - name: whatsapp_sales
+        label: Whatsapp sales
+        widget: WhatsApp for sales
+        required: false
+      - name: whatsapp_rentals
+        label: Whatsapp rentals
+        widget: WhatsApp for rentals
+        required: false
+      - name: email
+        label: Email
+        widget: Email
+        required: false
+      - name: address
+        label: Address
+        widget: text
+        required: false
+      - name: country_code
+        label: Country code
+        widget: Country code
+        required: false
+        hint: 234 for Nigeria. Numbers starting with 0 are converted for WhatsApp.
+    - name: currency
+      label: Currency
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: symbol
+        label: Symbol
+        widget: Currency symbol
+        required: false
+        hint: For example ₦
+    - name: theme
+      label: Look and colors
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: mode
+        label: Style
+        widget: select
+        required: false
+        options:
+        - dark
+        - light
+      - name: bg
+        label: Page background
+        widget: color
+        required: false
+        enableAlpha: false
+        hint: Leave empty to use the light or dark preset
+      - name: surface
+        label: Cards
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: surface2
+        label: Inner panels
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: text
+        label: Text
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: muted
+        label: Muted text
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: line
+        label: Lines
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: accent
+        label: Accent (buttons)
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: accent_text
+        label: Accent for text and links
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: heading_weight
+        label: Headline weight
+        widget: select
+        required: false
+        options:
+        - '700'
+        - '800'
+      - name: radius
+        label: Corner roundness (px)
+        widget: number
+        required: false
+        value_type: float
+        min: 0
+        max: 28
+        step: 1
+      - name: base_size
+        label: Base text size (px)
+        widget: number
+        required: false
+        value_type: float
+        min: 14
+        max: 20
+        step: 1
+      - name: content_width
+        label: Content width (px)
+        widget: number
+        required: false
+        value_type: float
+        min: 960
+        max: 1500
+        step: 20
+      - name: motion
+        label: Animations on
+        widget: boolean
+        required: false
+        default: true
+    - name: maintenance
+      label: Coming soon mode
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: enabled
+        label: Hide site behind a message
+        widget: boolean
+        required: false
+        default: false
+      - name: message
+        label: Message
+        widget: text
+        required: false
+        hint: Add ?preview=1 to the address to still see the real site.
+    - name: promo
+      label: Promo banner with countdown
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: enabled
+        label: Show banner
+        widget: boolean
+        required: false
+        default: true
+      - name: text
+        label: Text
+        widget: Text
+        required: false
+      - name: link
+        label: Link
+        widget: Link
+        required: false
+      - name: link_label
+        label: Link label
+        widget: Link label
+        required: false
+      - name: end
+        label: End
+        widget: Ends at
+        required: false
+        hint: 'Format: 2026-12-31T23:59:00+01:00. It hides itself after this time.'
+    - name: header
+      label: Header button
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: cta_label
+        label: Cta label
+        widget: Button label
+        required: false
+      - name: cta_link
+        label: Cta link
+        widget: Link
+        required: false
+        hint: '#contact, #rentals or a web address'
+    - name: hero
+      label: Hero
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: style
+        label: Style
+        widget: select
+        required: false
+        options:
+        - carousel
+        - single
+      - name: align
+        label: Text position
+        widget: select
+        required: false
+        options:
+        - left
+        - center
+      - name: height
+        label: Height (% of screen)
+        widget: number
+        required: false
+        value_type: float
+        min: 40
+        max: 100
+        step: 1
+      - name: overlay
+        label: Photo darkness
+        widget: number
+        required: false
+        value_type: float
+        min: 0
+        max: 0.9
+        step: 0.05
+      - name: interval
+        label: Seconds per slide
+        widget: number
+        required: false
+        value_type: float
+        min: 2
+        max: 15
+        step: 1
+      - name: slides
+        label: Slides
+        widget: list
+        required: false
+        fields:
+        - name: image
+          label: Photo
+          widget: image
+          required: false
+        - name: kicker
+          label: Kicker
+          widget: Small line
+          required: false
+        - name: title
+          label: Title
+          widget: Headline
+          required: false
+        - name: text
+          label: Text
+          widget: text
+          required: false
+        - name: button_label
+          label: Button label
+          widget: Button label
+          required: false
+        - name: button_link
+          label: Button link
+          widget: Button link
+          required: false
+        summary: '{{title}}'
+    - name: finder
+      label: Quick finder under the hero
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: enabled
+        label: Show finder
+        widget: boolean
+        required: false
+        default: true
+      - name: buy_label
+        label: Buy label
+        widget: Buy tab label
+        required: false
+      - name: rent_label
+        label: Rent label
+        widget: Rent tab label
+        required: false
+      - name: buy_button
+        label: Buy button
+        widget: Buy button label
+        required: false
+      - name: rent_button
+        label: Rent button
+        widget: Rent button label
+        required: false
+      - name: budgets
+        label: Budget bands, one per line
+        widget: text
+        required: false
+        hint: 'Format: min-max|Label, e.g. 0-5000000|Under 5m'
+    - name: brands
+      label: Brands strip
+      widget: list
+      required: false
+      fields:
+      - name: name
+        label: Name
+        widget: Brand
+        required: false
+      - name: logo
+        label: Logo (optional)
+        widget: image
+        required: false
+      summary: '{{name}}'
+    - name: sections
+      label: 'Sections: order, on/off, look'
+      widget: list
+      required: false
+      fields:
+      - name: id
+        label: Section
+        widget: select
+        required: false
+        options:
+        - featured
+        - inventory
+        - sold
+        - rentals
+        - packages
+        - why
+        - how
+        - sell
+        - finance
+        - reviews
+        - faq
+        - terms
+        - contact
+      - name: enabled
+        label: Show section
+        widget: boolean
+        required: false
+        default: true
+      - name: title
+        label: Title
+        widget: Title
+        required: false
+      - name: intro
+        label: Intro under title
+        widget: text
+        required: false
+      - name: nav
+        label: Nav
+        widget: Menu label
+        required: false
+      - name: space
+        label: Spacing
+        widget: select
+        required: false
+        options:
+        - compact
+        - normal
+        - roomy
+      - name: columns
+        label: Columns (card sections)
+        widget: number
+        required: false
+        value_type: float
+        min: 1
+        max: 5
+        step: 1
+      - name: tint
+        label: Tinted background
+        widget: boolean
+        required: false
+        default: false
+      - name: bg
+        label: Background color
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: color
+        label: Text color
+        widget: color
+        required: false
+        enableAlpha: false
+      - name: image
+        label: Background photo
+        widget: image
+        required: false
+      summary: '{{title}}'
+      hint: Drag to reorder.
+    - name: sales
+      label: Sales settings
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: labels
+        label: Status names
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+        - name: available
+          label: Available
+          widget: Available
+          required: false
+        - name: reserved
+          label: Reserved
+          widget: Reserved
+          required: false
+        - name: sold
+          label: Sold
+          widget: Sold
+          required: false
+        - name: rented_out
+          label: Rented out
+          widget: Rented out
+          required: false
+      - name: show_sold_in_grid
+        label: Keep sold cars in the main list
+        widget: boolean
+        required: false
+        default: false
+      - name: wa_template
+        label: WhatsApp opening message
+        widget: text
+        required: false
+      - name: quick_questions
+        label: Quick-question buttons
+        widget: list
+        required: false
+        fields:
+        - name: label
+          label: Label
+          widget: Button text
+          required: false
+        - name: message
+          label: Message sent
+          widget: text
+          required: false
+        summary: '{{label}}'
+      - name: calc
+        label: Payment calculator
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+        - name: enabled
+          label: Show
+          widget: boolean
+          required: false
+          default: true
+        - name: down_pct
+          label: Default down payment %
+          widget: number
+          required: false
+          value_type: float
+          min: 0
+          max: 90
+          step: 1
+        - name: months
+          label: Default months
+          widget: number
+          required: false
+          value_type: float
+          min: 1
+          max: 84
+          step: 1
+        - name: rate
+          label: Default yearly interest %
+          widget: number
+          required: false
+          value_type: float
+          min: 0
+          max: 100
+          step: 0.5
+        - name: disclaimer
+          label: Disclaimer
+          widget: text
+          required: false
+      - name: deposit
+        label: Reserve with deposit
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+        - name: enabled
+          label: Show
+          widget: boolean
+          required: false
+          default: true
+        - name: bank
+          label: Bank
+          widget: Bank
+          required: false
+        - name: name
+          label: Name
+          widget: Account name
+          required: false
+        - name: number
+          label: Number
+          widget: Account number
+          required: false
+        - name: hold_days
+          label: Hold days
+          widget: Days the car is held
+          required: false
+        - name: note
+          label: Note
+          widget: text
+          required: false
+    - name: rental
+      label: Rental settings
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: driver_daily
+        label: Default driver fee per day
+        widget: number
+        required: false
+        value_type: float
+        min: 0
+        max: 100000000
+        step: 1
+      - name: min_days
+        label: Minimum days
+        widget: number
+        required: false
+        value_type: float
+        min: 1
+        max: 30
+        step: 1
+      - name: disclaimer
+        label: Estimate disclaimer
+        widget: text
+        required: false
+      - name: requirements
+        label: What customers need, one per line
+        widget: text
+        required: false
+      - name: addons
+        label: Add-ons
+        widget: list
+        required: false
+        fields:
+        - name: label
+          label: Label
+          widget: Name
+          required: false
+        - name: price
+          label: Price
+          widget: number
+          required: false
+          value_type: float
+          min: 0
+          max: 100000000
+          step: 1
+        - name: per
+          label: Charged
+          widget: select
+          required: false
+          options:
+          - day
+          - trip
+        - name: enabled
+          label: 'On'
+          widget: boolean
+          required: false
+          default: true
+        summary: '{{label}}'
+      - name: delivery
+        label: Delivery areas
+        widget: list
+        required: false
+        fields:
+        - name: area
+          label: Area
+          widget: Area
+          required: false
+        - name: fee
+          label: Fee
+          widget: number
+          required: false
+          value_type: float
+          min: 0
+          max: 100000000
+          step: 1
+        summary: '{{area}}'
+      - name: terms
+        label: Hire terms
+        widget: list
+        required: false
+        fields:
+        - name: q
+          label: Q
+          widget: Heading
+          required: false
+        - name: a
+          label: Text
+          widget: text
+          required: false
+        summary: '{{q}}'
+    - name: packages
+      label: Rental packages
+      widget: list
+      required: false
+      fields:
+      - name: title
+        label: Title
+        widget: Title
+        required: false
+      - name: text
+        label: Text
+        widget: text
+        required: false
+      - name: price_note
+        label: Price note
+        widget: Price note
+        required: false
+      - name: image
+        label: Photo
+        widget: image
+        required: false
+      - name: link
+        label: Link
+        widget: Link
+        required: false
+      - name: button
+        label: Button
+        widget: Button label
+        required: false
+      summary: '{{title}}'
+    - name: why
+      label: Why choose us
+      widget: list
+      required: false
+      fields:
+      - name: title
+        label: Title
+        widget: Title
+        required: false
+      - name: text
+        label: Text
+        widget: text
+        required: false
+      summary: '{{title}}'
+    - name: how_buy
+      label: How buying works
+      widget: list
+      required: false
+      fields:
+      - name: title
+        label: Title
+        widget: Step
+        required: false
+      - name: text
+        label: Text
+        widget: text
+        required: false
+      summary: '{{title}}'
+    - name: how_rent
+      label: How renting works
+      widget: list
+      required: false
+      fields:
+      - name: title
+        label: Title
+        widget: Step
+        required: false
+      - name: text
+        label: Text
+        widget: text
+        required: false
+      summary: '{{title}}'
+    - name: partners
+      label: Financing and insurance partners
+      widget: list
+      required: false
+      fields:
+      - name: name
+        label: Name
+        widget: Name
+        required: false
+      - name: logo
+        label: Logo
+        widget: image
+        required: false
+      - name: text
+        label: Text
+        widget: text
+        required: false
+      summary: '{{name}}'
+    - name: warranty
+      label: Warranty and after-sales
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: title
+        label: Title
+        widget: Title
+        required: false
+      - name: text
+        label: Text
+        widget: text
+        required: false
+    - name: reviews
+      label: Reviews
+      widget: list
+      required: false
+      fields:
+      - name: name
+        label: Name
+        widget: Name
+        required: false
+      - name: car
+        label: Car
+        widget: Car or service
+        required: false
+      - name: text
+        label: Review
+        widget: text
+        required: false
+      - name: photo
+        label: Photo
+        widget: image
+        required: false
+      summary: '{{name}}'
+    - name: faq
+      label: FAQ
+      widget: list
+      required: false
+      fields:
+      - name: q
+        label: Q
+        widget: Question
+        required: false
+      - name: a
+        label: Answer
+        widget: text
+        required: false
+      summary: '{{q}}'
+    - name: branches
+      label: Branches
+      widget: list
+      required: false
+      fields:
+      - name: name
+        label: Name
+        widget: Name
+        required: false
+      - name: address
+        label: Address
+        widget: text
+        required: false
+      - name: hours
+        label: Hours
+        widget: Hours
+        required: false
+      - name: phone
+        label: Phone
+        widget: Phone
+        required: false
+      - name: whatsapp
+        label: Whatsapp
+        widget: WhatsApp
+        required: false
+      - name: lat
+        label: Lat
+        widget: Latitude
+        required: false
+        hint: In Google Maps press and hold the spot, copy the first number.
+      - name: lng
+        label: Lng
+        widget: Longitude
+        required: false
+      summary: '{{name}}'
+    - name: forms
+      label: Forms
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: booking
+        label: Rental booking form
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+        - name: enabled
+          label: Show this form
+          widget: boolean
+          required: false
+          default: true
+        - name: intro
+          label: Intro text
+          widget: text
+          required: false
+        - name: button
+          label: Button
+          widget: Button label
+          required: false
+        - name: success
+          label: Success
+          widget: Thank you message
+          required: false
+        - name: endpoint
+          label: Endpoint
+          widget: Form endpoint URL
+          required: false
+          hint: Formspree URL or Google Apps Script URL. Leave empty until connected.
+        - name: format
+          label: Send as
+          widget: select
+          required: false
+          options:
+          - json
+          - form
+          hint: json for Formspree. form for Google Apps Script.
+        - name: fields
+          label: Form fields
+          widget: list
+          required: false
+          fields:
+          - name: label
+            label: Label
+            widget: Label
+            required: false
+          - name: name
+            label: Name
+            widget: Field key
+            required: false
+            hint: Short, no spaces
+          - name: type
+            label: Type
+            widget: select
+            required: false
+            options:
+            - text
+            - email
+            - tel
+            - number
+            - date
+            - textarea
+            - select
+            - checkbox
+          - name: required
+            label: Required
+            widget: boolean
+            required: false
+            default: false
+          - name: options
+            label: Options
+            widget: Dropdown options
+            required: false
+            hint: Comma separated, dropdown only
+          summary: '{{label}}'
+      - name: enquiry
+        label: General enquiry form
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+        - name: enabled
+          label: Show this form
+          widget: boolean
+          required: false
+          default: true
+        - name: intro
+          label: Intro text
+          widget: text
+          required: false
+        - name: button
+          label: Button
+          widget: Button label
+          required: false
+        - name: success
+          label: Success
+          widget: Thank you message
+          required: false
+        - name: endpoint
+          label: Endpoint
+          widget: Form endpoint URL
+          required: false
+          hint: Formspree URL or Google Apps Script URL. Leave empty until connected.
+        - name: format
+          label: Send as
+          widget: select
+          required: false
+          options:
+          - json
+          - form
+          hint: json for Formspree. form for Google Apps Script.
+        - name: fields
+          label: Form fields
+          widget: list
+          required: false
+          fields:
+          - name: label
+            label: Label
+            widget: Label
+            required: false
+          - name: name
+            label: Name
+            widget: Field key
+            required: false
+            hint: Short, no spaces
+          - name: type
+            label: Type
+            widget: select
+            required: false
+            options:
+            - text
+            - email
+            - tel
+            - number
+            - date
+            - textarea
+            - select
+            - checkbox
+          - name: required
+            label: Required
+            widget: boolean
+            required: false
+            default: false
+          - name: options
+            label: Options
+            widget: Dropdown options
+            required: false
+            hint: Comma separated, dropdown only
+          summary: '{{label}}'
+      - name: offer
+        label: Make an offer form
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+        - name: enabled
+          label: Show this form
+          widget: boolean
+          required: false
+          default: true
+        - name: intro
+          label: Intro text
+          widget: text
+          required: false
+        - name: button
+          label: Button
+          widget: Button label
+          required: false
+        - name: success
+          label: Success
+          widget: Thank you message
+          required: false
+        - name: endpoint
+          label: Endpoint
+          widget: Form endpoint URL
+          required: false
+          hint: Formspree URL or Google Apps Script URL. Leave empty until connected.
+        - name: format
+          label: Send as
+          widget: select
+          required: false
+          options:
+          - json
+          - form
+          hint: json for Formspree. form for Google Apps Script.
+        - name: fields
+          label: Form fields
+          widget: list
+          required: false
+          fields:
+          - name: label
+            label: Label
+            widget: Label
+            required: false
+          - name: name
+            label: Name
+            widget: Field key
+            required: false
+            hint: Short, no spaces
+          - name: type
+            label: Type
+            widget: select
+            required: false
+            options:
+            - text
+            - email
+            - tel
+            - number
+            - date
+            - textarea
+            - select
+            - checkbox
+          - name: required
+            label: Required
+            widget: boolean
+            required: false
+            default: false
+          - name: options
+            label: Options
+            widget: Dropdown options
+            required: false
+            hint: Comma separated, dropdown only
+          summary: '{{label}}'
+      - name: inspection
+        label: Inspection and test drive form
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+        - name: enabled
+          label: Show this form
+          widget: boolean
+          required: false
+          default: true
+        - name: intro
+          label: Intro text
+          widget: text
+          required: false
+        - name: button
+          label: Button
+          widget: Button label
+          required: false
+        - name: success
+          label: Success
+          widget: Thank you message
+          required: false
+        - name: endpoint
+          label: Endpoint
+          widget: Form endpoint URL
+          required: false
+          hint: Formspree URL or Google Apps Script URL. Leave empty until connected.
+        - name: format
+          label: Send as
+          widget: select
+          required: false
+          options:
+          - json
+          - form
+          hint: json for Formspree. form for Google Apps Script.
+        - name: fields
+          label: Form fields
+          widget: list
+          required: false
+          fields:
+          - name: label
+            label: Label
+            widget: Label
+            required: false
+          - name: name
+            label: Name
+            widget: Field key
+            required: false
+            hint: Short, no spaces
+          - name: type
+            label: Type
+            widget: select
+            required: false
+            options:
+            - text
+            - email
+            - tel
+            - number
+            - date
+            - textarea
+            - select
+            - checkbox
+          - name: required
+            label: Required
+            widget: boolean
+            required: false
+            default: false
+          - name: options
+            label: Options
+            widget: Dropdown options
+            required: false
+            hint: Comma separated, dropdown only
+          summary: '{{label}}'
+      - name: sell
+        label: Sell or trade-in form
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+        - name: enabled
+          label: Show this form
+          widget: boolean
+          required: false
+          default: true
+        - name: intro
+          label: Intro text
+          widget: text
+          required: false
+        - name: button
+          label: Button
+          widget: Button label
+          required: false
+        - name: success
+          label: Success
+          widget: Thank you message
+          required: false
+        - name: endpoint
+          label: Endpoint
+          widget: Form endpoint URL
+          required: false
+          hint: Formspree URL or Google Apps Script URL. Leave empty until connected.
+        - name: format
+          label: Send as
+          widget: select
+          required: false
+          options:
+          - json
+          - form
+          hint: json for Formspree. form for Google Apps Script.
+        - name: fields
+          label: Form fields
+          widget: list
+          required: false
+          fields:
+          - name: label
+            label: Label
+            widget: Label
+            required: false
+          - name: name
+            label: Name
+            widget: Field key
+            required: false
+            hint: Short, no spaces
+          - name: type
+            label: Type
+            widget: select
+            required: false
+            options:
+            - text
+            - email
+            - tel
+            - number
+            - date
+            - textarea
+            - select
+            - checkbox
+          - name: required
+            label: Required
+            widget: boolean
+            required: false
+            default: false
+          - name: options
+            label: Options
+            widget: Dropdown options
+            required: false
+            hint: Comma separated, dropdown only
+          summary: '{{label}}'
+      - name: wanted
+        label: Car wanted form
+        widget: object
+        required: false
+        collapsed: true
+        fields:
+        - name: enabled
+          label: Show this form
+          widget: boolean
+          required: false
+          default: true
+        - name: intro
+          label: Intro text
+          widget: text
+          required: false
+        - name: button
+          label: Button
+          widget: Button label
+          required: false
+        - name: success
+          label: Success
+          widget: Thank you message
+          required: false
+        - name: endpoint
+          label: Endpoint
+          widget: Form endpoint URL
+          required: false
+          hint: Formspree URL or Google Apps Script URL. Leave empty until connected.
+        - name: format
+          label: Send as
+          widget: select
+          required: false
+          options:
+          - json
+          - form
+          hint: json for Formspree. form for Google Apps Script.
+        - name: fields
+          label: Form fields
+          widget: list
+          required: false
+          fields:
+          - name: label
+            label: Label
+            widget: Label
+            required: false
+          - name: name
+            label: Name
+            widget: Field key
+            required: false
+            hint: Short, no spaces
+          - name: type
+            label: Type
+            widget: select
+            required: false
+            options:
+            - text
+            - email
+            - tel
+            - number
+            - date
+            - textarea
+            - select
+            - checkbox
+          - name: required
+            label: Required
+            widget: boolean
+            required: false
+            default: false
+          - name: options
+            label: Options
+            widget: Dropdown options
+            required: false
+            hint: Comma separated, dropdown only
+          summary: '{{label}}'
+    - name: floater
+      label: WhatsApp floating button
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: enabled
+        label: Show
+        widget: boolean
+        required: false
+        default: true
+      - name: position
+        label: Side
+        widget: select
+        required: false
+        options:
+        - right
+        - left
+      - name: size
+        label: Size (px)
+        widget: number
+        required: false
+        value_type: float
+        min: 44
+        max: 90
+        step: 1
+      - name: menu
+        label: Open a menu (Sales, Rentals, Call)
+        widget: boolean
+        required: false
+        default: true
+      - name: sales_label
+        label: Sales label
+        widget: Sales label
+        required: false
+      - name: rentals_label
+        label: Rentals label
+        widget: Rentals label
+        required: false
+      - name: sales_message
+        label: Sales message
+        widget: text
+        required: false
+      - name: rentals_message
+        label: Rentals message
+        widget: text
+        required: false
+    - name: footer
+      label: Footer
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: about
+        label: About line
+        widget: text
+        required: false
+      - name: social
+        label: Social links
+        widget: list
+        required: false
+        fields:
+        - name: label
+          label: Label
+          widget: Name
+          required: false
+        - name: url
+          label: Url
+          widget: Link
+          required: false
+        summary: '{{label}}'
+      - name: links
+        label: Links
+        widget: list
+        required: false
+        fields:
+        - name: label
+          label: Label
+          widget: Label
+          required: false
+        - name: url
+          label: Url
+          widget: Link
+          required: false
+        summary: '{{label}}'
+      - name: legal
+        label: Legal text
+        widget: text
+        required: false
+    - name: share
+      label: WhatsApp share link
+      widget: object
+      required: false
+      collapsed: true
+      fields:
+      - name: enabled
+        label: Show in footer
+        widget: boolean
+        required: false
+        default: true
+      - name: text
+        label: Text
+        widget: Message
+        required: false
+  - name: cars
+    label: Cars for sale
+    file: cars.json
+    format: json
+    fields:
+    - name: items
+      label: Cars for sale
+      widget: list
+      required: false
+      fields:
+      - name: id
+        label: Id
+        widget: Link name
+        required: false
+        hint: Short, lowercase, letters and dashes only, e.g. camry-2018-01. Never change it after publishing.
+      - name: stock_code
+        label: Stock code
+        widget: Stock code
+        required: false
+      - name: title
+        label: Title
+        widget: Title
+        required: false
+      - name: brand
+        label: Brand
+        widget: Brand
+        required: false
+      - name: model
+        label: Model
+        widget: Model
+        required: false
+      - name: year
+        label: Year
+        widget: number
+        required: false
+        value_type: float
+        min: 1980
+        max: 2100
+        step: 1
+      - name: body
+        label: Body type
+        widget: select
+        required: false
+        options: &id001
+        - SUV
+        - Sedan
+        - Pickup
+        - Van
+        - Hatchback
+        - Coupe
+        - Bus
+      - name: price
+        label: Price
+        widget: number
+        required: false
+        value_type: float
+        min: 0
+        max: 100000000
+        step: 1
+      - name: old_price
+        label: Old price (shows a price drop)
+        widget: number
+        required: false
+        value_type: float
+        min: 0
+        max: 100000000
+        step: 1
+      - name: negotiable
+        label: Negotiable
+        widget: boolean
+        required: false
+        default: false
+      - name: status
+        label: Status
+        widget: select
+        required: false
+        options:
+        - available
+        - reserved
+        - sold
+      - name: sold_date
+        label: Sold date
+        widget: Sold date
+        required: false
+        hint: YYYY-MM-DD
+      - name: condition
+        label: Condition
+        widget: Condition label
+        required: false
+        hint: e.g. Brand new, Foreign used, Locally used
+      - name: mileage
+        label: Mileage (km)
+        widget: number
+        required: false
+        value_type: float
+        min: 0
+        max: 100000000
+        step: 1
+      - name: transmission
+        label: Transmission
+        widget: Gearbox
+        required: false
+      - name: fuel
+        label: Fuel
+        widget: Fuel
+        required: false
+      - name: engine
+        label: Engine
+        widget: Engine
+        required: false
+      - name: drivetrain
+        label: Drivetrain
+        widget: Drive
+        required: false
+      - name: color
+        label: Color
+        widget: Color
+        required: false
+      - name: seats
+        label: Seats
+        widget: number
+        required: false
+        value_type: float
+        min: 1
+        max: 60
+        step: 1
+      - name: location
+        label: Location
+        widget: Location
+        required: false
+      - name: photos
+        label: Photos
+        widget: list
+        required: false
+        fields:
+        - name: image
+          label: Photo
+          widget: image
+          required: false
+        summary: Photo
+      - name: video
+        label: Video
+        widget: Video link
+        required: false
+      - name: description
+        label: Description
+        widget: text
+        required: false
+      - name: featured
+        label: Featured
+        widget: boolean
+        required: false
+        default: false
+      - name: papers
+        label: Papers
+        widget: Papers, comma separated
+        required: false
+        hint: e.g. Customs paid, Registered, Complete documents
+      - name: inspection
+        label: Inspection checklist
+        widget: list
+        required: false
+        fields:
+        - name: item
+          label: Item
+          widget: Item
+          required: false
+        - name: ok
+          label: OK
+          widget: boolean
+          required: false
+          default: true
+        - name: note
+          label: Note
+          widget: Note
+          required: false
+        summary: '{{item}}'
+      - name: inspection_pdf
+        label: file
+        widget: Inspection PDF
+        required: false
+      - name: hidden
+        label: Hide (draft)
+        widget: boolean
+        required: false
+        default: false
+      summary: '{{title}}'
+  - name: rentals
+    label: Rentals
+    file: rentals.json
+    format: json
+    fields:
+    - name: items
+      label: Rental vehicles
+      widget: list
+      required: false
+      fields:
+      - name: id
+        label: Id
+        widget: Link name
+        required: false
+        hint: Short, lowercase, letters and dashes only. Never change it after publishing.
+      - name: title
+        label: Title
+        widget: Title
+        required: false
+      - name: brand
+        label: Brand
+        widget: Brand
+        required: false
+      - name: year
+        label: Year
+        widget: number
+        required: false
+        value_type: float
+        min: 1980
+        max: 2100
+        step: 1
+      - name: body
+        label: Type
+        widget: select
+        required: false
+        options: *id001
+      - name: seats
+        label: Seats
+        widget: number
+        required: false
+        value_type: float
+        min: 1
+        max: 60
+        step: 1
+      - name: transmission
+        label: Transmission
+        widget: Gearbox
+        required: false
+      - name: fuel
+        label: Fuel
+        widget: Fuel
+        required: false
+      - name: daily
+        label: Per day
+        widget: number
+        required: false
+        value_type: float
+        min: 0
+        max: 100000000
+        step: 1
+      - name: weekly
+        label: Per week (optional)
+        widget: number
+        required: false
+        value_type: float
+        min: 0
+        max: 100000000
+        step: 1
+      - name: monthly
+        label: Per month (optional)
+        widget: number
+        required: false
+        value_type: float
+        min: 0
+        max: 100000000
+        step: 1
+      - name: driver_daily
+        label: Driver fee per day (optional)
+        widget: number
+        required: false
+        value_type: float
+        min: 0
+        max: 100000000
+        step: 1
+      - name: deposit
+        label: Deposit
+        widget: number
+        required: false
+        value_type: float
+        min: 0
+        max: 100000000
+        step: 1
+      - name: mileage_limit
+        label: Mileage limit
+        widget: Mileage limit
+        required: false
+      - name: status
+        label: Status
+        widget: select
+        required: false
+        options:
+        - available
+        - rented_out
+      - name: suited_for
+        label: Suited for
+        widget: Suited for, comma separated
+        required: false
+        hint: Weddings, Airport, Business
+      - name: features
+        label: Features
+        widget: Features, comma separated
+        required: false
+      - name: description
+        label: Description
+        widget: text
+        required: false
+      - name: photos
+        label: Photos
+        widget: list
+        required: false
+        fields:
+        - name: image
+          label: Photo
+          widget: image
+          required: false
+        summary: Photo
+      - name: booked_dates
+        label: Booked dates, one per line
+        widget: text
+        required: false
+        hint: 'Format: 2026-12-10 to 2026-12-15'
+      - name: hidden
+        label: Hide (draft)
+        widget: boolean
+        required: false
+        default: false
+      summary: '{{title}}'

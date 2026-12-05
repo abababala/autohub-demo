@@ -1,0 +1,776 @@
+{
+  "brand": {
+    "name": "AutoHub",
+    "title": "AutoHub: cars for sale and hire",
+    "logo": "",
+    "logo_only": false,
+    "logo_height": 36,
+    "favicon": "",
+    "hours": "Mon to Sat, 8am to 6pm"
+  },
+  "contact": {
+    "phone": "08067384022",
+    "whatsapp_sales": "08067384022",
+    "whatsapp_rentals": "08067384022",
+    "email": "hello@example.com",
+    "address": "Placeholder address, city",
+    "country_code": "234"
+  },
+  "currency": {
+    "symbol": "₦"
+  },
+  "theme": {
+    "mode": "dark",
+    "bg": "",
+    "surface": "",
+    "surface2": "",
+    "text": "",
+    "muted": "",
+    "line": "",
+    "accent": "",
+    "accent_text": "",
+    "heading_weight": "800",
+    "radius": 14,
+    "base_size": 16,
+    "content_width": 1240,
+    "motion": true
+  },
+  "maintenance": {
+    "enabled": false,
+    "message": "Our new site is coming soon."
+  },
+  "promo": {
+    "enabled": true,
+    "text": "Placeholder offer: weekend rental discount.",
+    "link": "#rentals",
+    "link_label": "See rentals",
+    "end": "2027-01-31T23:59:00+01:00"
+  },
+  "header": {
+    "cta_label": "Enquire",
+    "cta_link": "#contact"
+  },
+  "hero": {
+    "style": "carousel",
+    "align": "left",
+    "height": 92,
+    "overlay": 0.25,
+    "interval": 6,
+    "slides": [
+      {
+        "image": "",
+        "kicker": "Placeholder slide one",
+        "title": "Find the car that fits your life",
+        "text": "A short line about what you sell and hire.",
+        "button_label": "Browse cars",
+        "button_link": "#inventory"
+      },
+      {
+        "image": "",
+        "kicker": "Placeholder slide two",
+        "title": "Hire by the day, week or month",
+        "text": "A short line about your rental service.",
+        "button_label": "See rentals",
+        "button_link": "#rentals"
+      },
+      {
+        "image": "",
+        "kicker": "Placeholder slide three",
+        "title": "Trade in your car with us",
+        "text": "A short line about trade-ins.",
+        "button_label": "Get a quote",
+        "button_link": "#sell"
+      }
+    ]
+  },
+  "finder": {
+    "enabled": true,
+    "buy_label": "Buy",
+    "rent_label": "Rent",
+    "buy_button": "Show cars",
+    "rent_button": "Show rentals",
+    "budgets": "0-5000000|Under 5 million\n5000000-10000000|5 to 10 million\n10000000-20000000|10 to 20 million\n20000000-|Over 20 million"
+  },
+  "brands": [
+    {
+      "name": "Brand A",
+      "logo": ""
+    },
+    {
+      "name": "Brand B",
+      "logo": ""
+    },
+    {
+      "name": "Brand C",
+      "logo": ""
+    },
+    {
+      "name": "Brand D",
+      "logo": ""
+    }
+  ],
+  "sections": [
+    {
+      "id": "featured",
+      "enabled": true,
+      "title": "Featured cars",
+      "intro": "Hand-picked from our stock.",
+      "nav": "Featured",
+      "space": "normal",
+      "columns": null,
+      "tint": false,
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "inventory",
+      "enabled": true,
+      "title": "Cars for sale",
+      "intro": "Filter by brand, body type and price.",
+      "nav": "Buy",
+      "space": "normal",
+      "columns": null,
+      "tint": false,
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "sold",
+      "enabled": true,
+      "title": "Recently sold",
+      "intro": "Proof that good cars move fast.",
+      "nav": "Sold",
+      "space": "normal",
+      "columns": null,
+      "tint": true,
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "rentals",
+      "enabled": true,
+      "title": "Rent a car",
+      "intro": "Set your dates to see what is free and an estimate.",
+      "nav": "Rent",
+      "space": "normal",
+      "columns": null,
+      "tint": false,
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "packages",
+      "enabled": true,
+      "title": "Hire packages",
+      "intro": "Weddings, airport, business and more.",
+      "nav": "Packages",
+      "space": "normal",
+      "columns": null,
+      "tint": true,
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "why",
+      "enabled": true,
+      "title": "Why choose us",
+      "intro": "",
+      "nav": "Why us",
+      "space": "normal",
+      "columns": null,
+      "tint": false,
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "how",
+      "enabled": true,
+      "title": "How it works",
+      "intro": "",
+      "nav": "How it works",
+      "space": "normal",
+      "columns": null,
+      "tint": true,
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "sell",
+      "enabled": true,
+      "title": "Sell, trade in or request a car",
+      "intro": "",
+      "nav": "Sell",
+      "space": "normal",
+      "columns": null,
+      "tint": false,
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "finance",
+      "enabled": true,
+      "title": "Financing and warranty",
+      "intro": "",
+      "nav": "Finance",
+      "space": "normal",
+      "columns": null,
+      "tint": true,
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "reviews",
+      "enabled": true,
+      "title": "What customers say",
+      "intro": "",
+      "nav": "Reviews",
+      "space": "normal",
+      "columns": null,
+      "tint": false,
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "faq",
+      "enabled": true,
+      "title": "Questions",
+      "intro": "",
+      "nav": "FAQ",
+      "space": "normal",
+      "columns": null,
+      "tint": true,
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "terms",
+      "enabled": true,
+      "title": "Rental requirements and terms",
+      "intro": "",
+      "nav": "Terms",
+      "space": "normal",
+      "columns": null,
+      "tint": false,
+      "bg": "",
+      "color": "",
+      "image": ""
+    },
+    {
+      "id": "contact",
+      "enabled": true,
+      "title": "Visit or contact us",
+      "intro": "",
+      "nav": "Contact",
+      "space": "normal",
+      "columns": null,
+      "tint": true,
+      "bg": "",
+      "color": "",
+      "image": ""
+    }
+  ],
+  "sales": {
+    "labels": {
+      "available": "Available",
+      "reserved": "Reserved",
+      "sold": "Sold",
+      "rented_out": "Rented out"
+    },
+    "show_sold_in_grid": false,
+    "wa_template": "Hello, I am interested in this car.",
+    "quick_questions": [
+      {
+        "label": "Is it still available?",
+        "message": "Hello, is this car still available?"
+      },
+      {
+        "label": "Can I inspect it?",
+        "message": "Hello, can I come and inspect this car?"
+      },
+      {
+        "label": "Installment payment?",
+        "message": "Hello, can I pay in installments?"
+      }
+    ],
+    "calc": {
+      "enabled": true,
+      "down_pct": 30,
+      "months": 12,
+      "rate": 20,
+      "disclaimer": "An estimate only. Your lender sets the real terms."
+    },
+    "deposit": {
+      "enabled": true,
+      "bank": "Bank name",
+      "name": "Account name",
+      "number": "0000000000",
+      "hold_days": "3",
+      "note": "Placeholder: how a reservation works."
+    }
+  },
+  "rental": {
+    "driver_daily": 20000,
+    "min_days": 1,
+    "disclaimer": "An estimate only. The final price is confirmed by us.",
+    "requirements": "Valid driver's licence\nGovernment ID\nProof of address\nSecurity deposit",
+    "addons": [
+      {
+        "label": "Child seat",
+        "price": 5000,
+        "per": "day",
+        "enabled": true
+      },
+      {
+        "label": "Extra driver",
+        "price": 10000,
+        "per": "trip",
+        "enabled": true
+      }
+    ],
+    "delivery": [
+      {
+        "area": "Area One",
+        "fee": 5000
+      },
+      {
+        "area": "Area Two",
+        "fee": 10000
+      }
+    ],
+    "terms": [
+      {
+        "q": "Deposit",
+        "a": "Placeholder text."
+      },
+      {
+        "q": "Fuel policy",
+        "a": "Placeholder text."
+      },
+      {
+        "q": "Late returns",
+        "a": "Placeholder text."
+      }
+    ]
+  },
+  "packages": [
+    {
+      "title": "Wedding hire",
+      "text": "Placeholder text.",
+      "price_note": "From a price you set",
+      "image": "",
+      "link": "#rentals",
+      "button": "See cars"
+    },
+    {
+      "title": "Airport pickup",
+      "text": "Placeholder text.",
+      "price_note": "",
+      "image": "",
+      "link": "#contact",
+      "button": "Ask us"
+    },
+    {
+      "title": "Corporate hire",
+      "text": "Placeholder text.",
+      "price_note": "",
+      "image": "",
+      "link": "#contact",
+      "button": "Get a quote"
+    }
+  ],
+  "why": [
+    {
+      "title": "Inspected cars",
+      "text": "Placeholder text."
+    },
+    {
+      "title": "Clear papers",
+      "text": "Placeholder text."
+    },
+    {
+      "title": "Fair prices",
+      "text": "Placeholder text."
+    },
+    {
+      "title": "After-sales care",
+      "text": "Placeholder text."
+    }
+  ],
+  "how_buy": [
+    {
+      "title": "Choose a car",
+      "text": "Placeholder text."
+    },
+    {
+      "title": "Inspect or test drive",
+      "text": "Placeholder text."
+    },
+    {
+      "title": "Pay or reserve",
+      "text": "Placeholder text."
+    },
+    {
+      "title": "Drive away",
+      "text": "Placeholder text."
+    }
+  ],
+  "how_rent": [
+    {
+      "title": "Pick dates and a car",
+      "text": "Placeholder text."
+    },
+    {
+      "title": "Confirm and pay deposit",
+      "text": "Placeholder text."
+    },
+    {
+      "title": "Collect or get delivery",
+      "text": "Placeholder text."
+    }
+  ],
+  "partners": [
+    {
+      "name": "Partner One",
+      "logo": "",
+      "text": "Placeholder text."
+    },
+    {
+      "name": "Partner Two",
+      "logo": "",
+      "text": "Placeholder text."
+    }
+  ],
+  "warranty": {
+    "title": "Warranty and after-sales",
+    "text": "Placeholder text about what you cover."
+  },
+  "reviews": [
+    {
+      "name": "Placeholder name",
+      "car": "Car bought",
+      "text": "A short customer comment goes here.",
+      "photo": ""
+    },
+    {
+      "name": "Another name",
+      "car": "Car rented",
+      "text": "Another short comment.",
+      "photo": ""
+    }
+  ],
+  "faq": [
+    {
+      "q": "Placeholder question?",
+      "a": "Placeholder answer."
+    }
+  ],
+  "branches": [
+    {
+      "name": "Main showroom",
+      "address": "Placeholder address",
+      "hours": "Mon to Sat, 8am to 6pm",
+      "phone": "08067384022",
+      "whatsapp": "08067384022",
+      "lat": "9.0765",
+      "lng": "7.3986"
+    }
+  ],
+  "forms": {
+    "booking": {
+      "enabled": true,
+      "intro": "",
+      "button": "Request booking",
+      "success": "Thank you. We will confirm shortly.",
+      "endpoint": "",
+      "format": "json",
+      "fields": [
+        {
+          "label": "Full name",
+          "name": "full_name",
+          "type": "text",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Phone",
+          "name": "phone",
+          "type": "tel",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Email",
+          "name": "email",
+          "type": "email",
+          "required": false,
+          "options": ""
+        },
+        {
+          "label": "Notes",
+          "name": "notes",
+          "type": "textarea",
+          "required": false,
+          "options": ""
+        }
+      ]
+    },
+    "enquiry": {
+      "enabled": true,
+      "intro": "",
+      "button": "Send",
+      "success": "Thank you. We will reply soon.",
+      "endpoint": "",
+      "format": "json",
+      "fields": [
+        {
+          "label": "Full name",
+          "name": "full_name",
+          "type": "text",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Phone",
+          "name": "phone",
+          "type": "tel",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Message",
+          "name": "message",
+          "type": "textarea",
+          "required": true,
+          "options": ""
+        }
+      ]
+    },
+    "offer": {
+      "enabled": true,
+      "intro": "Tell us what you can pay.",
+      "button": "Send offer",
+      "success": "Thank you. We will respond soon.",
+      "endpoint": "",
+      "format": "json",
+      "fields": [
+        {
+          "label": "Full name",
+          "name": "full_name",
+          "type": "text",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Phone",
+          "name": "phone",
+          "type": "tel",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Your offer",
+          "name": "offer",
+          "type": "number",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Message",
+          "name": "message",
+          "type": "textarea",
+          "required": false,
+          "options": ""
+        }
+      ]
+    },
+    "inspection": {
+      "enabled": true,
+      "intro": "",
+      "button": "Request a slot",
+      "success": "Thank you. We will confirm a time.",
+      "endpoint": "",
+      "format": "json",
+      "fields": [
+        {
+          "label": "Full name",
+          "name": "full_name",
+          "type": "text",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Phone",
+          "name": "phone",
+          "type": "tel",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Preferred date",
+          "name": "date",
+          "type": "date",
+          "required": false,
+          "options": ""
+        },
+        {
+          "label": "Type",
+          "name": "type",
+          "type": "select",
+          "required": true,
+          "options": "Inspection,Test drive"
+        }
+      ]
+    },
+    "sell": {
+      "enabled": true,
+      "intro": "Tell us about your car.",
+      "button": "Get a quote",
+      "success": "Thank you. We will be in touch.",
+      "endpoint": "",
+      "format": "json",
+      "fields": [
+        {
+          "label": "Full name",
+          "name": "full_name",
+          "type": "text",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Phone",
+          "name": "phone",
+          "type": "tel",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Make and model",
+          "name": "car",
+          "type": "text",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Year",
+          "name": "year",
+          "type": "number",
+          "required": false,
+          "options": ""
+        },
+        {
+          "label": "Mileage (km)",
+          "name": "mileage",
+          "type": "number",
+          "required": false,
+          "options": ""
+        },
+        {
+          "label": "Asking price",
+          "name": "price",
+          "type": "number",
+          "required": false,
+          "options": ""
+        },
+        {
+          "label": "I want a trade-in",
+          "name": "trade_in",
+          "type": "checkbox",
+          "required": false,
+          "options": ""
+        },
+        {
+          "label": "Notes",
+          "name": "notes",
+          "type": "textarea",
+          "required": false,
+          "options": ""
+        }
+      ]
+    },
+    "wanted": {
+      "enabled": true,
+      "intro": "We will look for it and call you.",
+      "button": "Send request",
+      "success": "Thank you. We will look for it.",
+      "endpoint": "",
+      "format": "json",
+      "fields": [
+        {
+          "label": "Full name",
+          "name": "full_name",
+          "type": "text",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Phone",
+          "name": "phone",
+          "type": "tel",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Car you want",
+          "name": "car",
+          "type": "text",
+          "required": true,
+          "options": ""
+        },
+        {
+          "label": "Budget",
+          "name": "budget",
+          "type": "text",
+          "required": false,
+          "options": ""
+        },
+        {
+          "label": "Notes",
+          "name": "notes",
+          "type": "textarea",
+          "required": false,
+          "options": ""
+        }
+      ]
+    }
+  },
+  "floater": {
+    "enabled": true,
+    "position": "right",
+    "size": 62,
+    "menu": true,
+    "sales_label": "WhatsApp Sales",
+    "rentals_label": "WhatsApp Rentals",
+    "sales_message": "Hello, I would like to ask about a car.",
+    "rentals_message": "Hello, I would like to ask about renting a car."
+  },
+  "footer": {
+    "about": "Placeholder one-line description of the business.",
+    "social": [
+      {
+        "label": "Instagram",
+        "url": "#"
+      },
+      {
+        "label": "Facebook",
+        "url": "#"
+      }
+    ],
+    "links": [],
+    "legal": "Placeholder legal text."
+  },
+  "share": {
+    "enabled": true,
+    "text": "Check out this dealership:"
+  }
+}

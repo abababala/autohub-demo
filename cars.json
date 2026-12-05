@@ -10,7 +10,7 @@
       "body": "SUV",
       "price": 14500000,
       "old_price": null,
-      "negotiable": false,
+      "negotiable": true,
       "status": "available",
       "sold_date": "",
       "condition": "Locally used",
@@ -22,7 +22,29 @@
       "color": "Silver",
       "seats": 5,
       "location": "Showroom",
-      "photos": [],
+      "photos": [
+        {
+          "image": "/assets/uploads/IMG_5601.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5604.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5609.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5610.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5602.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5606.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5611.jpeg"
+        }
+      ],
       "video": "",
       "description": "Placeholder description of the car.",
       "featured": true,
@@ -45,7 +67,7 @@
         }
       ],
       "inspection_pdf": "",
-      "hidden": false
+      "hidden": true
     },
     {
       "id": "placeholder-car-2",
@@ -116,7 +138,11 @@
       "color": "Silver",
       "seats": 5,
       "location": "Showroom",
-      "photos": [],
+      "photos": [
+        {
+          "image": ""
+        }
+      ],
       "video": "",
       "description": "Placeholder description of the car.",
       "featured": false,

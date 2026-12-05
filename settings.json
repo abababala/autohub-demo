@@ -50,23 +50,7 @@
     "cta_label": "Enquire",
     "cta_link": "#contact"
   },
-  "hero": {
-    "style": "",
-    "align": "",
-    "height": null,
-    "overlay": 0,
-    "interval": null,
-    "slides": [
-      {
-        "image": "",
-        "kicker": "",
-        "title": "",
-        "text": "",
-        "button_label": "",
-        "button_link": ""
-      }
-    ]
-  },
+  "hero": null,
   "finder": {
     "enabled": true,
     "buy_label": "Buy",

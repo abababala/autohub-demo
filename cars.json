@@ -7,7 +7,7 @@
       "brand": "Brand A",
       "model": "Model",
       "year": 2019,
-      "body": "SUV",
+      "body": "Sedan",
       "price": 14500000,
       "old_price": null,
       "negotiable": true,
@@ -75,7 +75,7 @@
       "title": "Placeholder Sedan 2020",
       "brand": "Brand A",
       "model": "Model",
-      "year": 2020,
+      "year": 2021,
       "body": "Sedan",
       "price": 9200000,
       "old_price": 9800000,
@@ -91,9 +91,22 @@
       "color": "Silver",
       "seats": 5,
       "location": "Showroom",
-      "photos": [],
+      "photos": [
+        {
+          "image": "/assets/uploads/IMG_5613.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5615.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5614.jpeg"
+        },
+        {
+          "image": "/assets/uploads/IMG_5616.jpeg"
+        }
+      ],
       "video": "",
-      "description": "Placeholder description of the car.",
+      "description": "Used yet exceptional car for your convenience.",
       "featured": true,
       "papers": "Customs paid, Registered",
       "inspection": [

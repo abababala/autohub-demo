@@ -1,11 +1,11 @@
 {
   "brand": {
     "name": "",
-    "title": "",
+    "title": "Autohub homepage | car sales, hire and rentals",
     "logo": "/assets/uploads/IMG_5666.png",
     "logo_only": true,
     "logo_height": 80,
-    "favicon": "",
+    "favicon": "/assets/uploads/IMG_5666.png",
     "hours": ""
   },
   "contact": {

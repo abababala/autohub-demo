@@ -354,7 +354,7 @@
   "packages": [
     {
       "title": "Wedding hire",
-      "text": "Placeholder text.",
+      "text": "Luxury Mercedes Benz for wedding hire.",
       "price_note": "From a price you set",
       "image": "",
       "link": "#rentals",
@@ -362,7 +362,7 @@
     },
     {
       "title": "Airport pickup",
-      "text": "Placeholder text.",
+      "text": "Executive airport pickups in a prado",
       "price_note": "",
       "image": "",
       "link": "#contact",
@@ -370,7 +370,7 @@
     },
     {
       "title": "Corporate hire",
-      "text": "Placeholder text.",
+      "text": "Prados for corporate hire.",
       "price_note": "",
       "image": "",
       "link": "#contact",

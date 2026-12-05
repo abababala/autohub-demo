@@ -734,7 +734,7 @@
   },
   "floater": {
     "enabled": true,
-    "position": "right",
+    "position": "left",
     "size": 62,
     "menu": true,
     "sales_label": "WhatsApp Sales",
@@ -743,7 +743,7 @@
     "rentals_message": "Hello, I would like to ask about renting a car."
   },
   "footer": {
-    "about": "Placeholder one-line description of the business.",
+    "about": "A home for car rental, hire or get your new car today.",
     "social": [
       {
         "label": "Instagram",

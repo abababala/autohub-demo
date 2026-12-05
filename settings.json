@@ -50,7 +50,39 @@
     "cta_label": "Enquire",
     "cta_link": "#contact"
   },
-  "hero": null,
+  "hero": {
+    "style": "carousel",
+    "align": "center",
+    "height": 40,
+    "overlay": 0.05,
+    "interval": 4,
+    "slides": [
+      {
+        "image": "/assets/uploads/IMG_5692.jpeg",
+        "kicker": "Cars you can Trust",
+        "title": "",
+        "text": "",
+        "button_label": "",
+        "button_link": ""
+      },
+      {
+        "image": "/assets/uploads/IMG_5693.jpeg",
+        "kicker": "Luxury and convenience",
+        "title": "Luxury and convenience",
+        "text": "",
+        "button_label": "",
+        "button_link": ""
+      },
+      {
+        "image": "/assets/uploads/IMG_5676.jpeg",
+        "kicker": "The interior of a lifetime",
+        "title": "",
+        "text": "",
+        "button_label": "",
+        "button_link": ""
+      }
+    ]
+  },
   "finder": {
     "enabled": true,
     "buy_label": "Buy",
